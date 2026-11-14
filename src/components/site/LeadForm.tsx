@@ -17,7 +17,7 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
     const data = Object.fromEntries(f.entries()) as Record<string, string>;
     setBusy(true);
     try {
-      await submitLead({ data: { ...data, consent: data.consent === "on" } as never });
+      await submitLead({ data: { ...data, consent: data["consent"] === "on" } as never });
       setDone(true);
       (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead");
     } catch {
