@@ -6,7 +6,7 @@ import ai from "@/assets/work-ai.jpg";
 
 const icons = [Smartphone, PanelsTopLeft, Sparkles, Cloud];
 export function ServiceList({ services }: { services: Tables<"services">[] }) {
-  return <div>{services.map((s, i) => { const Icon = icons[i % icons.length]; return <Link key={s.id} to="/services/$slug" params={{ slug: s.slug }} className="group grid items-start gap-5 border-t border-border py-8 md:grid-cols-[60px_1fr_1fr_30px]"><span className="text-sm text-muted-foreground">0{i + 1}</span><h3 className="flex items-center gap-4 text-3xl"><Icon className="size-5 shrink-0 text-accent" />{s.title}</h3><p className="max-w-lg text-sm leading-relaxed text-muted-foreground">{s.summary}</p><ArrowUpRight className="hidden transition-transform group-hover:-translate-y-1 group-hover:translate-x-1 md:block" /></Link>; })}</div>;
+  return <div>{services.map((s, i) => { const Icon = icons[i % icons.length] ?? Smartphone; return <Link key={s.id} to="/services/$slug" params={{ slug: s.slug }} className="group grid items-start gap-5 border-t border-border py-8 md:grid-cols-[60px_1fr_1fr_30px]"><span className="text-sm text-muted-foreground">0{i + 1}</span><h3 className="flex items-center gap-4 text-3xl"><Icon className="size-5 shrink-0 text-accent" />{s.title}</h3><p className="max-w-lg text-sm leading-relaxed text-muted-foreground">{s.summary}</p><ArrowUpRight className="hidden transition-transform group-hover:-translate-y-1 group-hover:translate-x-1 md:block" /></Link>; })}</div>;
 }
 export function ProjectList({ projects }: { projects: Tables<"projects">[] }) {
   return <div className="grid gap-10 md:grid-cols-2">{projects.map((p, i) => <article key={p.id}>

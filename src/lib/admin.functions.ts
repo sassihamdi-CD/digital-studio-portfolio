@@ -27,7 +27,9 @@ export const editContent = createServerFn({ method: "POST" }).middleware([requir
   if (data.action === "delete") {
     const id = data.row[key];
     if (typeof id !== "string") throw new Error("Missing record.");
-    const { error } = await context.supabase.from(data.table).delete().eq(key, id);
+    const { error } = data.table === "site_settings"
+      ? await context.supabase.from("site_settings").delete().eq("key", id)
+      : await context.supabase.from(data.table).delete().eq("id", id);
     if (error) throw new Error("Could not delete record.");
   } else {
     // RLS independently limits all writes to administrators.
