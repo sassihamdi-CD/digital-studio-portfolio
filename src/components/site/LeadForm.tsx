@@ -3,11 +3,14 @@ import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { submitLead } from "@/lib/leads.functions";
 import { useT } from "@/lib/i18n";
+import { useServerFn } from "@tanstack/react-start";
+import { Button } from "@/components/ui/button";
 
 const field = "w-full border-b border-border bg-transparent py-3 text-base outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground";
 
 export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
   const { t } = useT();
+  const send = useServerFn(submitLead);
   const [busy, setBusy] = useState(false);
   const [done, setDone] = useState(false);
 
@@ -17,7 +20,7 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
     const data = Object.fromEntries(f.entries()) as Record<string, string>;
     setBusy(true);
     try {
-      await submitLead({ data: { ...data, consent: data["consent"] === "on" } as never });
+      await send({ data: { ...data, consent: data["consent"] === "on" } });
       setDone(true);
       (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead");
     } catch {
@@ -56,9 +59,9 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
         <input type="checkbox" name="consent" required className="mt-1 accent-foreground" />
         <span>{t("form_consent")} <Link to="/privacy" className="underline">Privacy Policy</Link></span>
       </label>
-      <button disabled={busy} className="bg-primary px-8 py-4 text-sm text-primary-foreground transition-opacity hover:opacity-85 disabled:opacity-50 md:w-fit">
+      <Button type="submit" disabled={busy} className="h-auto rounded-none px-8 py-4 md:w-fit">
         {busy ? "…" : t("form_send")} →
-      </button>
+      </Button>
     </form>
   );
 }

@@ -27,6 +27,7 @@ export function Footer() {
             <li><Link to="/privacy">Privacy Policy</Link></li>
             <li><Link to="/cookies">Cookie Policy</Link></li>
             <li><Link to="/legal">Legal notice</Link></li>
+            <li><Link to="/admin">Owner area</Link></li>
           </ul>
         </div>
       </div>
