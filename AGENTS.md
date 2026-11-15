@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Public content uses a shared query and server read function; private management uses authenticated server functions with explicit administrator checks so route visibility is not the security boundary.
+- Uploaded website media stays in private storage; only references selected in public content can receive temporary signed URLs, preventing exposure of unrelated uploads.
+- Keep page rendering under TanStack file routes and the shared shell; use reusable content lists to keep management changes consistent across public pages.
