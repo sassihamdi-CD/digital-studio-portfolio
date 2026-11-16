@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { business } from "@/lib/business";
 
 export function Footer() {
   return (
@@ -32,8 +33,8 @@ export function Footer() {
         </div>
       </div>
       <div className="container-x flex flex-col justify-between gap-2 border-t border-ink-foreground/15 py-6 text-xs opacity-60 md:flex-row">
-        <p>© {new Date().getFullYear()} Adriforge — Sassi Hamdi · P.IVA [to be added] · Ancona, Italia</p>
-        <p>GDPR (EU 2016/679) compliant</p>
+        <p>© {new Date().getFullYear()} Adriforge — {business.owner} · P.IVA {business.vatNumber} · Ancona, Italia</p>
+        <p>Italian B2B engineering & consulting</p>
       </div>
     </footer>
   );
