@@ -32,3 +32,5 @@ use the editor.
 - Public content uses a shared query and server read function; private management uses authenticated server functions with explicit administrator checks so route visibility is not the security boundary.
 - Uploaded website media stays in private storage; only references selected in public content can receive temporary signed URLs, preventing exposure of unrelated uploads.
 - Keep page rendering under TanStack file routes and the shared shell; use reusable content lists to keep management changes consistent across public pages.
+- Keep confirmed legal identifiers in a shared browser-safe business module to preserve formatting across legal pages and metadata.
+- Use progressive-enhancement intersection reveals and pathname-keyed transitions; content stays accessible without JavaScript or with reduced motion.

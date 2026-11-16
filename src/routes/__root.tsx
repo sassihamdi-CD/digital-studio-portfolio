@@ -18,6 +18,8 @@ import { Footer } from "@/components/site/Footer";
 import { CookieBanner } from "@/components/site/CookieBanner";
 import { supabase } from "@/integrations/supabase/client";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { PageMotion } from "@/components/site/PageMotion";
+import { business } from "@/lib/business";
 
 function NotFoundComponent() {
   return (
@@ -114,6 +116,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "@context": "https://schema.org",
           "@type": "ProfessionalService",
           name: "Adriforge",
+          vatID: `IT${business.vatNumber}`,
           description: "Senior software, mobile, AI and cloud engineering for European businesses.",
           founder: { "@type": "Person", name: "Sassi Hamdi", jobTitle: "Senior Software Engineer, AI & Platform Engineer" },
           address: { "@type": "PostalAddress", addressLocality: "Ancona", addressCountry: "IT" },
@@ -160,7 +163,7 @@ function RootComponent() {
       <LangProvider>
         <Header />
         <main className="min-h-[60vh]">
-          <Outlet />
+          <PageMotion><Outlet /></PageMotion>
         </main>
         <Footer />
         <CookieBanner />

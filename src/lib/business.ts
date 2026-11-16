@@ -1,0 +1,1 @@
+export const business = { owner: "Sassi Hamdi", vatNumber: "03056830429" } as const;
