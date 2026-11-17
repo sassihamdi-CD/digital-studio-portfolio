@@ -1,4 +1,6 @@
 # Website completion
+- [ ] Add dedicated project pages with challenge, solution, proposed technologies and honest outcome reporting.
+- [ ] Verify case-study navigation, direct links and mobile layouts.
 - [x] Verify every mobile menu destination and improve mobile navigation.
 - [x] Expand agency pages with detailed services, project concepts, studio approach and founder consulting information.
 - [x] Add scroll and navigation motion that respects reduced-motion settings.
