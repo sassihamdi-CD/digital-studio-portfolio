@@ -1,8 +1,8 @@
 # Website completion
-- [ ] Verify every mobile menu destination and improve mobile navigation.
-- [ ] Expand agency pages with detailed services, project concepts, studio approach and founder consulting information.
-- [ ] Add scroll and navigation motion that respects reduced-motion settings.
-- [ ] Display confirmed Partita IVA 03056830429.
+- [x] Verify every mobile menu destination and improve mobile navigation.
+- [x] Expand agency pages with detailed services, project concepts, studio approach and founder consulting information.
+- [x] Add scroll and navigation motion that respects reduced-motion settings.
+- [x] Display confirmed Partita IVA 03056830429.
 - [x] Build the home page and connect public service/project content.
 - [x] Build private content editing, media uploads and enquiry inbox.
 - [x] Verify enquiry submission and database readback.
