@@ -160,7 +160,8 @@
 @keyframes page-enter { from { opacity: .4; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .reveal-ready { opacity: 0; transform: translateY(24px); transition: opacity 650ms ease, transform 650ms ease; }
 .reveal-ready.is-visible { opacity: 1; transform: none; }
-.mobile-navigation { animation: page-enter 250ms ease-out both; max-height: calc(100svh - 64px); overflow-y: auto; }
+.mobile-navigation { animation: menu-enter 250ms ease-out both; max-height: calc(100svh - 64px); overflow-y: auto; }
+@keyframes menu-enter { from { transform: translateY(-8px); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .reveal-ready { opacity: 1; transform: none; } }
 @media (max-width: 640px) { .home-cover { height: auto; min-height: 650px; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

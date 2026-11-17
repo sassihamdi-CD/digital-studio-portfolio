@@ -34,3 +34,4 @@ use the editor.
 - Keep page rendering under TanStack file routes and the shared shell; use reusable content lists to keep management changes consistent across public pages.
 - Keep confirmed legal identifiers in a shared browser-safe business module to preserve formatting across legal pages and metadata.
 - Use progressive-enhancement intersection reveals and pathname-keyed transitions; content stays accessible without JavaScript or with reduced motion.
+- Service detail files use an un-nested trailing underscore so the overview cannot swallow the detail page while public URLs remain unchanged.
