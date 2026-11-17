@@ -9,7 +9,7 @@ import { serviceGuides } from "@/lib/service-guides";
 import mobile from "@/assets/work-mobile.jpg";
 import ai from "@/assets/work-ai.jpg";
 
-export const Route = createFileRoute("/services/$slug")({
+export const Route = createFileRoute("/services_/$slug")({
   loader: ({ context }) => context.queryClient.ensureQueryData(siteContentQuery),
   head: ({ loaderData, params }) => {
     const service = loaderData?.services.find(s => s.slug === params.slug);
