@@ -2,6 +2,7 @@ import { createServerFn } from "@tanstack/react-start";
 import { requireSupabaseAuth } from "@/integrations/supabase/auth-middleware";
 import { requireAdminRole } from "./admin-access";
 import { z } from "zod";
+import { parseCaseStudy } from "./case-studies";
 
 export const getAdminContent = createServerFn({ method: "GET" }).middleware([requireSupabaseAuth]).handler(async ({ context }) => {
   const { data: allowed, error } = await context.supabase.rpc("has_role", { _user_id: context.userId, _role: "admin" });
@@ -32,6 +33,10 @@ export const editContent = createServerFn({ method: "POST" }).middleware([requir
       : await context.supabase.from(data.table).delete().eq("id", id);
     if (error) throw new Error("Could not delete record.");
   } else {
+    if (data.table === "projects" && data.row["case_study"] &&
+      (typeof data.row["case_study"] !== "string" || !parseCaseStudy(data.row["case_study"]))) {
+      throw new Error("Case study details must contain valid structured project information.");
+    }
     // RLS independently limits all writes to administrators.
     const { error } = await context.supabase.from(data.table).upsert(data.row as never);
     if (error) throw new Error("Could not save record. Check required fields and unique slugs.");

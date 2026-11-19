@@ -1,4 +1,6 @@
 # Website completion
+- [ ] Replace illustrative catalogue with six founder-described AI projects and dedicated case studies.
+- [ ] Verify real project pages, filters and outcome accuracy on desktop and mobile.
 - [x] Add dedicated project pages with challenge, solution, proposed technologies and honest outcome reporting.
 - [x] Verify case-study navigation, direct links and mobile layouts.
 - [x] Verify every mobile menu destination and improve mobile navigation.

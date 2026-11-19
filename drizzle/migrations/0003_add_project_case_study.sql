@@ -1,0 +1,1 @@
+ALTER TABLE public.projects ADD COLUMN case_study text NOT NULL DEFAULT '';

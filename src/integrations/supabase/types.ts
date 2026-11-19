@@ -55,6 +55,7 @@ export type Database = {
       }
       projects: {
         Row: {
+          case_study: string
           category: string
           client: string
           created_at: string
@@ -68,6 +69,7 @@ export type Database = {
           video_url: string | null
         }
         Insert: {
+          case_study?: string
           category?: string
           client?: string
           created_at?: string
@@ -81,6 +83,7 @@ export type Database = {
           video_url?: string | null
         }
         Update: {
+          case_study?: string
           category?: string
           client?: string
           created_at?: string
