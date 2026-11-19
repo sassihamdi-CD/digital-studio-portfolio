@@ -35,3 +35,5 @@ use the editor.
 - Keep confirmed legal identifiers in a shared browser-safe business module to preserve formatting across legal pages and metadata.
 - Use progressive-enhancement intersection reveals and pathname-keyed transitions; content stays accessible without JavaScript or with reduced motion.
 - Service detail files use an un-nested trailing underscore so the overview cannot swallow the detail page while public URLs remain unchanged.
+
+- Project detail pages use stable project IDs and an un-nested file route to avoid overview interception; browser-safe concept guides keep unverified seeded results out of public claims.

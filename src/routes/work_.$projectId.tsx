@@ -1,0 +1,52 @@
+import { Link, createFileRoute, notFound, useRouter } from "@tanstack/react-router";
+import { useSuspenseQuery } from "@tanstack/react-query";
+import { ArrowLeft, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { PageHero } from "@/components/site/PageHero";
+import { AgencyCTA, EditorialSection } from "@/components/site/AgencySections";
+import { siteContentQuery } from "@/lib/content";
+import { getCaseStudy } from "@/lib/case-studies";
+import { seo } from "@/lib/seo";
+
+export const Route = createFileRoute("/work_/$projectId")({
+  loader: async ({ context, params }) => {
+    const data = await context.queryClient.ensureQueryData(siteContentQuery);
+    if (!data.projects.some(p => p.id === params.projectId)) throw notFound();
+    return data;
+  },
+  head: ({ loaderData, params }) => {
+    const project = loaderData?.projects.find(p => p.id === params.projectId);
+    const image = project?.image_url;
+    return { meta: [...seo(`${project?.title ?? "Project unavailable"} — Adriforge`, project ? `Challenge, proposed solution, technologies and measurement approach for ${project.title}. Illustrative project concept.` : "Explore Adriforge's engineering project showcase."), ...(image?.startsWith("https://") ? [{ property: "og:image", content: image }, { name: "twitter:image", content: image }] : [])] };
+  },
+  component: CaseStudyPage,
+  notFoundComponent: () => <><PageHero eyebrow="Adriforge / Work" title="Project unavailable" sub="This project is no longer in the showcase." /><div className="container-x pb-20"><Button asChild variant="outline"><Link to="/work"><ArrowLeft />Back to work</Link></Button></div></>,
+  errorComponent: ({ reset }) => {
+    const router = useRouter();
+    return <><PageHero eyebrow="Adriforge / Work" title="This project couldn’t load" sub="Please try again to load the project story." /><div className="container-x pb-20"><Button onClick={async () => { await router.invalidate(); reset(); }}>Try again</Button></div></>;
+  },
+});
+
+function CaseStudyPage() {
+  const { projectId } = Route.useParams();
+  const { data } = useSuspenseQuery(siteContentQuery);
+  const project = data.projects.find(p => p.id === projectId);
+  if (!project) return null;
+  const study = getCaseStudy(project);
+  const next = data.projects[(data.projects.findIndex(p => p.id === projectId) + 1) % data.projects.length];
+  return <>
+    <div className="container-x pt-10"><Button asChild variant="link" className="h-auto p-0 text-muted-foreground"><Link to="/work"><ArrowLeft />All projects</Link></Button></div>
+    <PageHero eyebrow={`Adriforge / ${project.category} / Concept study`} title={project.title} sub={project.summary} />
+    <section className="container-x pb-16">
+      <div className="mb-8 grid gap-6 border-y border-border py-6 sm:grid-cols-3"><div><p className="eyebrow">Discipline</p><p className="mt-3">{project.category}</p></div><div><p className="eyebrow">Project status</p><p className="mt-3">Illustrative concept</p></div><div><p className="eyebrow">Measured results</p><p className="mt-3">Not yet verified</p></div></div>
+      {project.video_url ? <video controls playsInline preload="metadata" src={project.video_url} poster={project.image_url ?? study.image} className="aspect-[16/9] max-h-[620px] w-full bg-secondary object-contain" /> : <img src={project.image_url || study.image} alt={`${project.title} — illustrative product visual`} className="aspect-[16/9] max-h-[620px] w-full object-cover" />}
+      <p className="mt-4 max-w-3xl text-sm leading-6 text-muted-foreground">Illustrative project concept, not a verified client engagement. The approach and technologies below are proposed; no delivered results are claimed.</p>
+    </section>
+    <EditorialSection number="01" label="The challenge" title="The problem worth solving."><p className="max-w-3xl text-lg leading-8 text-muted-foreground md:ml-auto">{study.challenge}</p></EditorialSection>
+    <EditorialSection number="02" label="The solution" title="From complexity to a clear system."><div className="grid gap-10 md:grid-cols-3">{study.solution.map(([title, text], i) => <article key={title} className="reveal border-t border-border pt-6"><p className="text-sm text-accent">0{i + 1}</p><h3 className="mt-5 text-3xl">{title}</h3><p className="mt-5 text-sm leading-7 text-muted-foreground">{text}</p></article>)}</div></EditorialSection>
+    <section className="bg-secondary"><EditorialSection number="03" label="Proposed technologies" title="The tools behind the approach."><ul className="grid gap-x-12 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">{study.technologies.map(([name, role]) => <li key={name} className="reveal border-t border-border pt-5"><p className="font-medium">{name}</p><p className="mt-3 text-sm leading-6 text-muted-foreground">{role}</p></li>)}</ul></EditorialSection></section>
+    <EditorialSection number="04" label="Measurable outcomes" title="A framework for proving impact."><p className="mb-10 max-w-2xl text-sm leading-7 text-muted-foreground">No verified before-and-after measurements are available for this concept. A real case study would report the baseline, result, measurement period and supporting evidence for each indicator.</p><div className="grid gap-10 md:grid-cols-3">{study.measurements.map(([name, method]) => <article key={name} className="reveal border-t border-border pt-6"><p className="eyebrow">Measurement indicator</p><h3 className="mt-5 text-3xl">{name}</h3><p className="mt-5 text-sm leading-7 text-muted-foreground">{method}</p><p className="mt-6 text-sm font-medium text-accent">Result: not measured</p></article>)}</div></EditorialSection>
+    {next && next.id !== project.id && <section className="container-x border-t border-border py-16"><p className="eyebrow">Next project</p><Link to="/work/$projectId" params={{ projectId: next.id }} className="group mt-6 flex items-center justify-between gap-6"><h2 className="break-words text-4xl md:text-6xl">{next.title}</h2><ArrowRight className="size-8 shrink-0 text-accent transition-transform group-hover:translate-x-2" /></Link></section>}
+    <AgencyCTA title="Have a similar challenge?" />
+  </>;
+}
