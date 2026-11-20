@@ -1,6 +1,7 @@
 # Website completion
-- [ ] Replace illustrative catalogue with six founder-described AI projects and dedicated case studies.
-- [ ] Verify real project pages, filters and outcome accuracy on desktop and mobile.
+- [x] Add illustrative planning targets and time ranges without claiming achieved results or historical delivery dates.
+- [x] Replace illustrative catalogue with six founder-described AI projects and dedicated case studies.
+- [x] Verify real project pages, filters and outcome accuracy on desktop and mobile.
 - [x] Add dedicated project pages with challenge, solution, proposed technologies and honest outcome reporting.
 - [x] Verify case-study navigation, direct links and mobile layouts.
 - [x] Verify every mobile menu destination and improve mobile navigation.
@@ -10,8 +11,9 @@
 - [x] Build the home page and connect public service/project content.
 - [x] Build private content editing, media uploads and enquiry inbox.
 - [x] Verify enquiry submission and database readback.
-- [ ] Verify signed-in management (awaiting owner's first account).
+- [x] Verify signed-in case-study management with a temporary administrator; owner account still needs creation.
 - [x] Complete service and work pages; add founder introduction.
-- [ ] Add verified founder experience, CV and real case studies (awaiting source material).
+- [x] Add six founder-described real case studies.
+- [ ] Add founder CV, original project media and measured outcomes (awaiting source material).
 - [ ] Complete legal text and translations (awaiting legal details and CV).
 - [ ] Enable owner email notifications (awaiting verified sender domain).

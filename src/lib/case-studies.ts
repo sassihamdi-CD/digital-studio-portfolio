@@ -12,6 +12,12 @@ export const caseStudySchema = z.object({
   delivered: z.array(pair),
   measurements: z.array(pair),
   languageCount: z.number().int().positive().optional(),
+  planning: z.object({
+    evidence: z.literal("illustrative-targets"),
+    deliveryRange: z.string().min(1),
+    scope: z.string().min(1),
+    targets: z.array(pair),
+  }).optional(),
 });
 export type CaseStudy = z.infer<typeof caseStudySchema>;
 export function parseCaseStudy(value: string | null | undefined): CaseStudy | null {
