@@ -12,7 +12,7 @@ export function ServiceList({ services }: { services: Tables<"services">[] }) {
 export function ProjectList({ projects }: { projects: Tables<"projects">[] }) {
   return <div className="grid gap-10 md:grid-cols-2">{projects.map(p => <article key={p.id}>
     <div className="aspect-[4/3] overflow-hidden bg-secondary">{p.video_url ? <video src={p.video_url} poster={p.image_url ?? undefined} controls playsInline preload="metadata" className="h-full w-full object-cover" /> : <img src={p.image_url || getCaseStudy(p).image} alt={`${p.title} — illustrative visual`} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />}</div>
-    {!p.image_url && !p.video_url && <p className="mt-2 text-xs text-muted-foreground">Illustrative visual · product screenshots forthcoming</p>}
+    {!p.image_url && !p.video_url && <p className="mt-2 text-xs text-muted-foreground">AI-generated project illustration · not a product screenshot</p>}
     <p className="mt-5 text-xs text-accent">{p.category} · {getCaseStudy(p).status === "founder-reported" ? "Built by Sassi Hamdi" : "Illustrative concept"}</p><h3 className="mt-3 text-3xl"><Link to="/work/$projectId" params={{ projectId: p.id }} className="transition-colors hover:text-accent">{p.title}</Link></h3><p className="mt-3 max-w-lg text-sm leading-relaxed text-muted-foreground">{p.summary}</p>
     <Button asChild variant="link" className="mt-5 h-auto p-0"><Link to="/work/$projectId" params={{ projectId: p.id }} aria-label={`Explore case study: ${p.title}`}>Explore case study<ArrowUpRight /></Link></Button>
   </article>)}</div>;

@@ -1,4 +1,5 @@
 # Website completion
+- [x] Generate six distinct project-specific visuals and verify them in previews and case studies.
 - [x] Add illustrative planning targets and time ranges without claiming achieved results or historical delivery dates.
 - [x] Replace illustrative catalogue with six founder-described AI projects and dedicated case studies.
 - [x] Verify real project pages, filters and outcome accuracy on desktop and mobile.

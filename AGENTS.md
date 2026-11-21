@@ -37,3 +37,4 @@ use the editor.
 - Service detail files use an un-nested trailing underscore so the overview cannot swallow the detail page while public URLs remain unchanged.
 
 - Project detail pages use stable project IDs and an un-nested file route to avoid overview interception; validated case-study JSON stays on each editable project row, with founder-reported capabilities separated from unprovided performance evidence.
+- Generated project illustrations use CDN asset pointers mapped by stable project ID across lists and detail pages; uploaded project media takes precedence so authentic screenshots can replace illustrations.
