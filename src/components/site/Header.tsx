@@ -1,3 +1,4 @@
+import { useCopy } from "@/lib/i18n";
 import { Link, useLocation } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
@@ -5,6 +6,7 @@ import { useT, type Lang } from "@/lib/i18n";
 import { Button } from "@/components/ui/button";
 
 export function Header() {
+  const c = useCopy();
   const { t, lang, setLang } = useT();
   const [open, setOpen] = useState(false);
   const { pathname } = useLocation();
@@ -25,35 +27,35 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/90 backdrop-blur">
       <div className="container-x flex h-16 items-center justify-between">
-        <Link to="/" className="font-serif text-2xl">Adriforge<span className="text-accent">.</span></Link>
-        <nav aria-label="Main navigation" className="hidden items-center gap-8 text-sm lg:flex">
+        <Link to="/" className="font-serif text-2xl">{c("Adriforge")}<span className="text-accent">.</span></Link>
+        <nav aria-label={c("Main navigation")} className="hidden items-center gap-8 text-sm lg:flex">
           {links.map((l) => (
-            <Link key={l.to} to={l.to} className="text-muted-foreground transition-colors hover:text-foreground" activeProps={{ className: "text-foreground" }}>{l.label}</Link>
+            <Link key={l.to} to={l.to} className="text-muted-foreground transition-colors hover:text-foreground" activeProps={{ className: "text-foreground" }}>{c(l.label)}</Link>
           ))}
         </nav>
         <div className="flex items-center gap-3">
           <div className="hidden gap-1 text-xs sm:flex">
             {(["en", "it", "fr"] as Lang[]).map((l) => (
-              <Button variant="ghost" size="sm" key={l} onClick={() => setLang(l)} aria-pressed={lang === l} className={`px-1.5 uppercase ${lang === l ? "text-foreground" : "text-muted-foreground"}`}>{l}</Button>
+              <Button variant="ghost" size="sm" key={l} onClick={() => setLang(l)} aria-pressed={lang === l} className={`px-1.5 uppercase ${lang === l ? "text-foreground" : "text-muted-foreground"}`}>{c(l)}</Button>
             ))}
           </div>
-          <Button asChild className="hidden h-auto whitespace-normal rounded-none py-2.5 md:inline-flex"><Link to="/contact">{t("cta_call")}</Link></Button>
-          <Button variant="ghost" size="icon" className="lg:hidden" aria-label="Menu" aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</Button>
+          <Button asChild className="hidden h-auto whitespace-normal rounded-none py-2.5 md:inline-flex"><Link to="/contact">{c(t("cta_call"))}</Link></Button>
+          <Button variant="ghost" size="icon" className="lg:hidden" aria-label={c("Menu")} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</Button>
         </div>
       </div>
       {open && (
-        <nav id="mobile-navigation" aria-label="Mobile navigation" className="mobile-navigation absolute inset-x-0 top-16 border-b border-border bg-background lg:hidden">
+        <nav id="mobile-navigation" aria-label={c("Mobile navigation")} className="mobile-navigation absolute inset-x-0 top-16 border-b border-border bg-background lg:hidden">
           <div className="container-x flex flex-col py-5">
-            <p className="eyebrow mb-4">Adriforge / Explore</p>
+            <p className="eyebrow mb-4">{c("Adriforge / Explore")}</p>
             {links.map((l, i) => (
-              <Link key={l.to} to={l.to} onClick={() => setOpen(false)} activeProps={{ className: "text-accent" }} className="flex items-center gap-4 border-t border-border py-4 font-serif text-3xl"><span className="font-sans text-xs text-muted-foreground">0{i + 1}</span><span className="flex-1">{l.label}</span><ArrowUpRight className="size-5" /></Link>
+              <Link key={l.to} to={l.to} onClick={() => setOpen(false)} activeProps={{ className: "text-accent" }} className="flex items-center gap-4 border-t border-border py-4 font-serif text-3xl"><span className="font-sans text-xs text-muted-foreground">0{c(i + 1)}</span><span className="flex-1">{c(l.label)}</span><ArrowUpRight className="size-5" /></Link>
             ))}
             <div className="mt-3 flex gap-3 text-sm">
               {(["en", "it", "fr"] as Lang[]).map((l) => (
-                <Button variant="ghost" size="sm" key={l} onClick={() => setLang(l)} aria-pressed={lang === l} className={`uppercase ${lang === l ? "text-foreground" : "text-muted-foreground"}`}>{l}</Button>
+                <Button variant="ghost" size="sm" key={l} onClick={() => setLang(l)} aria-pressed={lang === l} className={`uppercase ${lang === l ? "text-foreground" : "text-muted-foreground"}`}>{c(l)}</Button>
               ))}
             </div>
-            <Button asChild className="mt-4 h-auto whitespace-normal rounded-none py-4"><Link to="/contact" onClick={() => setOpen(false)}>{t("cta_call")}<ArrowUpRight /></Link></Button>
+            <Button asChild className="mt-4 h-auto whitespace-normal rounded-none py-4"><Link to="/contact" onClick={() => setOpen(false)}>{c(t("cta_call"))}<ArrowUpRight /></Link></Button>
           </div>
         </nav>
       )}

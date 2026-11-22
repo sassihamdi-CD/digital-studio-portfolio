@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
+import { translateText } from "./localize";
 
 export type Lang = "en" | "it" | "fr";
 
@@ -56,9 +57,10 @@ const Ctx = createContext<{ lang: Lang; setLang: (l: Lang) => void; t: (k: DictK
 export function LangProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>("en");
   useEffect(() => {
-    const saved = localStorage.getItem("lang") as Lang | null;
-    const nav = navigator.language.slice(0, 2) as Lang;
-    const l = saved ?? (["it", "fr"].includes(nav) ? nav : "en");
+    const saved = localStorage.getItem("lang");
+    const nav = navigator.language.slice(0, 2);
+    const candidate = saved ?? nav;
+    const l: Lang = candidate === "it" || candidate === "fr" ? candidate : "en";
     setLangState(l);
   }, []);
   useEffect(() => { document.documentElement.lang = lang; }, [lang]);
@@ -67,3 +69,10 @@ export function LangProvider({ children }: { children: ReactNode }) {
 }
 
 export const useT = () => useContext(Ctx);
+
+export function useCopy() {
+  const { lang } = useT();
+  // Only render-facing strings are translated; React elements, callbacks and
+  // submitted form values remain untouched.
+  return <T,>(value: T): T => typeof value === "string" ? translateText(value, lang) as T : value;
+}

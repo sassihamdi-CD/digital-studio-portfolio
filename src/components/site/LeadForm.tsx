@@ -1,3 +1,4 @@
+import { useCopy } from "@/lib/i18n";
 import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { toast } from "sonner";
@@ -9,6 +10,7 @@ import { Button } from "@/components/ui/button";
 const field = "w-full border-b border-border bg-transparent py-3 text-base outline-none transition-colors placeholder:text-muted-foreground focus:border-foreground";
 
 export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
+  const c = useCopy();
   const { t } = useT();
   const send = useServerFn(submitLead);
   const [busy, setBusy] = useState(false);
@@ -30,37 +32,37 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
     }
   }
 
-  if (done) return <p className="border border-border p-8 font-serif text-3xl">{t("form_sent")}</p>;
+  if (done) return <p className="border border-border p-8 font-serif text-3xl">{c(t("form_sent"))}</p>;
 
   return (
     <form onSubmit={onSubmit} className="grid gap-6 md:grid-cols-2">
-      <input name="name" required minLength={2} placeholder={t("form_name")} className={field} />
-      <input name="email" type="email" required placeholder={t("form_email")} className={field} />
-      <input name="company" placeholder={t("form_company")} className={field} />
+      <input name="name" required minLength={2} placeholder={c(t("form_name"))} className={field} />
+      <input name="email" type="email" required placeholder={c(t("form_email"))} className={field} />
+      <input name="company" placeholder={c(t("form_company"))} className={field} />
       <select name="service" defaultValue={defaultService} className={field}>
-        <option value="">{t("form_service")}</option>
-        <option>Mobile app development</option>
-        <option>Web apps & SaaS platforms</option>
-        <option>AI & machine learning</option>
-        <option>Cloud, DevOps & platform engineering</option>
-        <option>Dedicated senior team</option>
+        <option value="">{c(t("form_service"))}</option>
+        <option>{c("Mobile app development")}</option>
+        <option>{c("Web apps & SaaS platforms")}</option>
+        <option>{c("AI & machine learning")}</option>
+        <option>{c("Cloud, DevOps & platform engineering")}</option>
+        <option>{c("Dedicated senior team")}</option>
       </select>
       <select name="budget" defaultValue="" className={field}>
-        <option value="">{t("form_budget")}</option>
-        <option>€10k – €25k</option><option>€25k – €60k</option><option>€60k – €150k</option><option>€150k+</option>
+        <option value="">{c(t("form_budget"))}</option>
+        <option>{c("€10k – €25k")}</option><option>{c("€25k – €60k")}</option><option>{c("€60k – €150k")}</option><option>{c("€150k+")}</option>
       </select>
       <select name="timeline" defaultValue="" className={field}>
-        <option value="">{t("form_timeline")}</option>
-        <option>ASAP</option><option>1–3 months</option><option>3–6 months</option><option>Exploring</option>
+        <option value="">{c(t("form_timeline"))}</option>
+        <option>{c("ASAP")}</option><option>{c("1–3 months")}</option><option>{c("3–6 months")}</option><option>{c("Exploring")}</option>
       </select>
-      <textarea name="message" required minLength={10} rows={4} placeholder={t("form_message")} className={`${field} md:col-span-2`} />
+      <textarea name="message" required minLength={10} rows={4} placeholder={c(t("form_message"))} className={`${field} md:col-span-2`} />
       <input name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />
       <label className="flex items-start gap-3 text-sm text-muted-foreground md:col-span-2">
         <input type="checkbox" name="consent" required className="mt-1 accent-foreground" />
-        <span>{t("form_consent")} <Link to="/privacy" className="underline">Privacy Policy</Link></span>
+        <span>{c(t("form_consent"))} <Link to="/privacy" className="underline">{c("Privacy Policy")}</Link></span>
       </label>
       <Button type="submit" disabled={busy} className="h-auto rounded-none px-8 py-4 md:w-fit">
-        {busy ? "…" : t("form_send")} →
+        {c(busy ? "…" : t("form_send"))} →
       </Button>
     </form>
   );
