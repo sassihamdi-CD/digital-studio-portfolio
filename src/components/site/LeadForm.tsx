@@ -26,7 +26,7 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
       setDone(true);
       (window as unknown as { gtag?: (...a: unknown[]) => void }).gtag?.("event", "generate_lead");
     } catch {
-      toast.error("Please check the fields and try again.");
+      toast.error(c("Please check the fields and try again."));
     } finally {
       setBusy(false);
     }
@@ -41,19 +41,19 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
       <input name="company" placeholder={c(t("form_company"))} className={field} />
       <select name="service" defaultValue={defaultService} className={field}>
         <option value="">{c(t("form_service"))}</option>
-        <option>{c("Mobile app development")}</option>
-        <option>{c("Web apps & SaaS platforms")}</option>
-        <option>{c("AI & machine learning")}</option>
-        <option>{c("Cloud, DevOps & platform engineering")}</option>
-        <option>{c("Dedicated senior team")}</option>
+        <option value="Mobile app development">{c("Mobile app development")}</option>
+        <option value="Web apps & SaaS platforms">{c("Web apps & SaaS platforms")}</option>
+        <option value="AI & machine learning">{c("AI & machine learning")}</option>
+        <option value="Cloud, DevOps & platform engineering">{c("Cloud, DevOps & platform engineering")}</option>
+        <option value="Dedicated senior team">{c("Dedicated senior team")}</option>
       </select>
       <select name="budget" defaultValue="" className={field}>
         <option value="">{c(t("form_budget"))}</option>
-        <option>{c("€10k – €25k")}</option><option>{c("€25k – €60k")}</option><option>{c("€60k – €150k")}</option><option>{c("€150k+")}</option>
+        <option value="€10k – €25k">{c("€10k – €25k")}</option><option value="€25k – €60k">{c("€25k – €60k")}</option><option value="€60k – €150k">{c("€60k – €150k")}</option><option value="€150k+">{c("€150k+")}</option>
       </select>
       <select name="timeline" defaultValue="" className={field}>
         <option value="">{c(t("form_timeline"))}</option>
-        <option>{c("ASAP")}</option><option>{c("1–3 months")}</option><option>{c("3–6 months")}</option><option>{c("Exploring")}</option>
+        <option value="ASAP">{c("ASAP")}</option><option value="1–3 months">{c("1–3 months")}</option><option value="3–6 months">{c("3–6 months")}</option><option value="Exploring">{c("Exploring")}</option>
       </select>
       <textarea name="message" required minLength={10} rows={4} placeholder={c(t("form_message"))} className={`${field} md:col-span-2`} />
       <input name="website" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden />

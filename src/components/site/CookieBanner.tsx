@@ -1,5 +1,6 @@
 import { useCopy } from "@/lib/i18n";
 import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/button";
 import { Link } from "@tanstack/react-router";
 
 type Gtag = (...a: unknown[]) => void;
@@ -32,8 +33,8 @@ export function CookieBanner() {
       <p className="text-sm text-muted-foreground">{c("We use essential cookies to run this site and, with your consent, advertising and analytics cookies (Google) to measure our campaigns.")}<Link to="/cookies" className="underline">{c("Cookie Policy")}</Link>
       </p>
       <div className="mt-4 flex gap-2">
-        <button onClick={() => choose(false)} className="flex-1 border border-border px-4 py-2 text-sm">{c("Reject")}</button>
-        <button onClick={() => choose(true)} className="flex-1 bg-primary px-4 py-2 text-sm text-primary-foreground">{c("Accept")}</button>
+        <Button variant="outline" onClick={() => choose(false)} className="flex-1">{c("Reject")}</Button>
+        <Button onClick={() => choose(true)} className="flex-1">{c("Accept")}</Button>
       </div>
     </div>
   );
