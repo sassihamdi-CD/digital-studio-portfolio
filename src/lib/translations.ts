@@ -1571,5 +1571,1317 @@ export const translations: Record<string, readonly [string, string]> = {
   "Founder OS": [
     "Founder OS",
     "Founder OS"
+  ],
+  "Page not found": [
+    "Pagina non trovata",
+    "Page introuvable"
+  ],
+  "The page you're looking for doesn't exist or has been moved.": [
+    "La pagina che cerchi non esiste o è stata spostata.",
+    "La page que vous recherchez n’existe pas ou a été déplacée."
+  ],
+  "Go home": [
+    "Torna alla home",
+    "Retour à l’accueil"
+  ],
+  "This page didn't load": [
+    "Questa pagina non è stata caricata",
+    "Cette page n’a pas pu être chargée"
+  ],
+  "Something went wrong on our end. You can try refreshing or head back home.": [
+    "Si è verificato un problema da parte nostra. Puoi provare ad aggiornare la pagina o tornare alla home.",
+    "Un problème est survenu de notre côté. Vous pouvez actualiser la page ou revenir à l’accueil."
+  ],
+  "Try again": [
+    "Riprova",
+    "Réessayer"
+  ],
+  "Adriforge — Senior software & AI engineering, Italy": [
+    "Adriforge — Ingegneria software e IA senior, Italia",
+    "Adriforge — Ingénierie logicielle et IA senior, Italie"
+  ],
+  "Senior software & AI engineering, Italy": [
+    "Ingegneria software e IA senior, Italia",
+    "Ingénierie logicielle et IA senior, Italie"
+  ],
+  "Italian senior engineering team building mobile apps, SaaS, AI and cloud platforms for European companies.": [
+    "Team italiano di ingegneri senior che sviluppa app mobili, SaaS, IA e piattaforme cloud per aziende europee.",
+    "Équipe italienne d’ingénieurs seniors qui développe des applications mobiles, des SaaS, des solutions d’IA et des plateformes cloud pour les entreprises européennes."
+  ],
+  "Senior software, mobile, AI and cloud engineering for European businesses.": [
+    "Ingegneria software, mobile, IA e cloud senior per le imprese europee.",
+    "Ingénierie logicielle, mobile, IA et cloud senior pour les entreprises européennes."
+  ],
+  "Senior Software Engineer, AI & Platform Engineer": [
+    "Ingegnere software senior, ingegnere IA e piattaforme",
+    "Ingénieur logiciel senior, ingénieur IA et plateformes"
+  ],
+  "The studio — Adriforge senior engineering team": [
+    "Lo studio — Il team di ingegneri senior di Adriforge",
+    "Le studio — L’équipe d’ingénieurs seniors d’Adriforge"
+  ],
+  "The studio": [
+    "Lo studio",
+    "Le studio"
+  ],
+  "Adriforge senior engineering team": [
+    "Il team di ingegneri senior di Adriforge",
+    "L’équipe d’ingénieurs seniors d’Adriforge"
+  ],
+  "Meet the approach behind Adriforge: four senior engineers led by Sassi Hamdi, delivering B2B software and consulting from Italy.": [
+    "Scopri l’approccio di Adriforge: quattro ingegneri senior guidati da Sassi Hamdi, che forniscono software B2B e consulenza dall’Italia.",
+    "Découvrez l’approche d’Adriforge : quatre ingénieurs seniors dirigés par Sassi Hamdi, qui réalisent des logiciels B2B et proposent du conseil depuis l’Italie."
+  ],
+  "Meet the approach behind Adriforge": [
+    "Scopri l’approccio di Adriforge",
+    "Découvrez l’approche d’Adriforge"
+  ],
+  "four senior engineers led by Sassi Hamdi, delivering B2B software and consulting from Italy.": [
+    "quattro ingegneri senior guidati da Sassi Hamdi, che forniscono software B2B e consulenza dall’Italia.",
+    "quatre ingénieurs seniors dirigés par Sassi Hamdi, qui réalisent des logiciels B2B et proposent du conseil depuis l’Italie."
+  ],
+  "Adriforge / Independent engineering studio": [
+    "Adriforge / Studio indipendente di ingegneria",
+    "Adriforge / Studio d’ingénierie indépendant"
+  ],
+  "Independent engineering studio": [
+    "Studio indipendente di ingegneria",
+    "Studio d’ingénierie indépendant"
+  ],
+  "Four senior engineers. Direct collaboration. A shared commitment to software that works beyond its first release.": [
+    "Quattro ingegneri senior. Collaborazione diretta. Un impegno condiviso per un software che funzioni anche dopo il primo rilascio.",
+    "Quatre ingénieurs seniors. Une collaboration directe. Un engagement commun pour des logiciels qui restent performants au-delà de leur première version."
+  ],
+  "Illustrative engineering team workspace": [
+    "Spazio di lavoro illustrativo di un team di ingegneri",
+    "Espace de travail illustratif d’une équipe d’ingénieurs"
+  ],
+  "AI-generated studio image · team photos coming soon": [
+    "Immagine dello studio generata con l’IA · foto del team in arrivo",
+    "Image du studio générée par IA · photos de l’équipe à venir"
+  ],
+  "AI-generated studio image": [
+    "Immagine dello studio generata con l’IA",
+    "Image du studio générée par IA"
+  ],
+  "team photos coming soon": [
+    "foto del team in arrivo",
+    "photos de l’équipe à venir"
+  ],
+  "Four seniors.": [
+    "Quattro senior.",
+    "Quatre seniors."
+  ],
+  "One team.": [
+    "Un solo team.",
+    "Une seule équipe."
+  ],
+  "Led by Sassi Hamdi, Adriforge brings together four senior engineers for software development, applied AI and cloud consulting.": [
+    "Guidato da Sassi Hamdi, Adriforge riunisce quattro ingegneri senior per lo sviluppo software, l’IA applicata e la consulenza cloud.",
+    "Dirigé par Sassi Hamdi, Adriforge réunit quatre ingénieurs seniors pour le développement logiciel, l’IA appliquée et le conseil cloud."
+  ],
+  "We work as an extension of your product team: direct communication, clear responsibilities and B2B agreements for fixed-scope projects or ongoing collaboration.": [
+    "Lavoriamo come un’estensione del tuo team di prodotto: comunicazione diretta, responsabilità chiare e accordi B2B per progetti a perimetro definito o collaborazioni continuative.",
+    "Nous travaillons comme une extension de votre équipe produit : communication directe, responsabilités claires et accords B2B pour des projets à périmètre défini ou une collaboration continue."
+  ],
+  "We work as an extension of your product team": [
+    "Lavoriamo come un’estensione del tuo team di prodotto",
+    "Nous travaillons comme une extension de votre équipe produit"
+  ],
+  "direct communication, clear responsibilities and B2B agreements for fixed-scope projects or ongoing collaboration.": [
+    "comunicazione diretta, responsabilità chiare e accordi B2B per progetti a perimetro definito o collaborazioni continuative.",
+    "communication directe, responsabilités claires et accords B2B pour des projets à périmètre défini ou une collaboration continue."
+  ],
+  "Senior engineers": [
+    "Ingegneri senior",
+    "Ingénieurs seniors"
+  ],
+  "Italy": [
+    "Italia",
+    "Italie"
+  ],
+  "Our base, Europe our market": [
+    "La nostra base, l’Europa il nostro mercato",
+    "Notre base, l’Europe notre marché"
+  ],
+  "Projects & consulting": [
+    "Progetti e consulenza",
+    "Projets et conseil"
+  ],
+  "Our principles": [
+    "I nostri principi",
+    "Nos principes"
+  ],
+  "Small by design. Accountable by default.": [
+    "Piccoli per scelta. Responsabili per principio.",
+    "Une petite structure par choix. La responsabilité comme principe."
+  ],
+  "Talk to the builders": [
+    "Parla con chi realizza il tuo software",
+    "Parlez aux personnes qui réalisent votre logiciel"
+  ],
+  "Work directly with the people designing and implementing your system. Questions reach engineers, not a chain of account managers.": [
+    "Lavora direttamente con chi progetta e implementa il tuo sistema. Le domande arrivano agli ingegneri, non a una catena di account manager.",
+    "Travaillez directement avec les personnes qui conçoivent et réalisent votre système. Vos questions parviennent aux ingénieurs, sans passer par une chaîne de responsables de compte."
+  ],
+  "Challenge the brief": [
+    "Mettiamo in discussione il brief",
+    "Questionner le brief"
+  ],
+  "We want to understand the business need behind a feature. A simpler solution or a smaller first release may be the better investment.": [
+    "Vogliamo capire l’esigenza aziendale dietro una funzionalità. Una soluzione più semplice o una prima versione più ridotta potrebbe essere l’investimento migliore.",
+    "Nous voulons comprendre le besoin métier derrière une fonctionnalité. Une solution plus simple ou une première version plus limitée peut être un meilleur investissement."
+  ],
+  "Leave a strong foundation": [
+    "Lasciamo solide fondamenta",
+    "Laisser des bases solides"
+  ],
+  "Delivery includes the decisions, documentation and knowledge your team needs to keep moving after the engagement.": [
+    "La consegna include le decisioni, la documentazione e le conoscenze di cui il tuo team ha bisogno per proseguire dopo l’incarico.",
+    "La livraison comprend les décisions, la documentation et les connaissances nécessaires à votre équipe pour poursuivre après la mission."
+  ],
+  "Collaboration": [
+    "Collaborazione",
+    "Collaboration"
+  ],
+  "Built around your business.": [
+    "Intorno alla tua attività.",
+    "Autour de votre activité."
+  ],
+  "From conversation to release": [
+    "Dal primo confronto al rilascio",
+    "Du premier échange à la mise en production"
+  ],
+  "How the work moves forward.": [
+    "Come procede il lavoro.",
+    "Comment le travail avance."
+  ],
+  "Italy & Europe": [
+    "Italia ed Europa",
+    "Italie et Europe"
+  ],
+  "Close collaboration, wherever you work.": [
+    "Collaborazione stretta, ovunque lavori.",
+    "Une collaboration étroite, où que vous travailliez."
+  ],
+  "Based in Italy, we collaborate with businesses across Europe. Engagements can combine remote engineering, regular project discussions and agreed on-site sessions.": [
+    "Con base in Italia, collaboriamo con aziende in tutta Europa. Gli incarichi possono combinare sviluppo da remoto, confronti periodici sul progetto e sessioni in presenza concordate.",
+    "Basés en Italie, nous collaborons avec des entreprises dans toute l’Europe. Les missions peuvent combiner ingénierie à distance, échanges réguliers sur le projet et sessions sur site convenues ensemble."
+  ],
+  "Ancona · Italian base": [
+    "Ancona · Base italiana",
+    "Ancona · Base italienne"
+  ],
+  "Italian base": [
+    "Base italiana",
+    "Base italienne"
+  ],
+  "Milano · Roma · Bologna · Engagement locations": [
+    "Milano · Roma · Bologna · Sedi di collaborazione",
+    "Milano · Roma · Bologna · Lieux d’intervention"
+  ],
+  "Engagement locations": [
+    "Sedi di collaborazione",
+    "Lieux d’intervention"
+  ],
+  "English · Italiano · Français": [
+    "Inglese · Italiano · Francese",
+    "Anglais · Italien · Français"
+  ],
+  "English": [
+    "Inglese",
+    "Anglais"
+  ],
+  "Meet the team behind your next project.": [
+    "Conosci il team del tuo prossimo progetto.",
+    "Rencontrez l’équipe de votre prochain projet."
+  ],
+  "Owner sign-in — Adriforge": [
+    "Accesso del titolare — Adriforge",
+    "Connexion du propriétaire — Adriforge"
+  ],
+  "Owner sign-in": [
+    "Accesso del titolare",
+    "Connexion du propriétaire"
+  ],
+  "Private website management for Adriforge.": [
+    "Gestione privata del sito web di Adriforge.",
+    "Gestion privée du site web d’Adriforge."
+  ],
+  "Sign-in could not be completed. Please try again.": [
+    "Impossibile completare l’accesso. Riprova.",
+    "La connexion n’a pas pu être effectuée. Veuillez réessayer."
+  ],
+  "Check your email to confirm your account, then sign in.": [
+    "Controlla la tua email per confermare l’account, poi accedi.",
+    "Consultez votre messagerie pour confirmer votre compte, puis connectez-vous."
+  ],
+  "Unable to continue. Check your email and password, or try again later.": [
+    "Impossibile continuare. Controlla email e password oppure riprova più tardi.",
+    "Impossible de continuer. Vérifiez votre adresse e-mail et votre mot de passe, ou réessayez plus tard."
+  ],
+  "Private": [
+    "Privato",
+    "Privé"
+  ],
+  "Create owner account": [
+    "Crea un account titolare",
+    "Créer un compte propriétaire"
+  ],
+  "Welcome back": [
+    "Bentornato",
+    "Heureux de vous revoir"
+  ],
+  "Continue with Google": [
+    "Continua con Google",
+    "Continuer avec Google"
+  ],
+  "Sign in with Lovable": [
+    "Accedi con Lovable",
+    "Se connecter avec Lovable"
+  ],
+  "Email": [
+    "Email",
+    "E-mail"
+  ],
+  "Password": [
+    "Password",
+    "Mot de passe"
+  ],
+  "Please wait…": [
+    "Attendi…",
+    "Veuillez patienter…"
+  ],
+  "Create account": [
+    "Crea account",
+    "Créer un compte"
+  ],
+  "Sign in": [
+    "Accedi",
+    "Se connecter"
+  ],
+  "Already have an account? Sign in": [
+    "Hai già un account? Accedi",
+    "Vous avez déjà un compte ? Connectez-vous"
+  ],
+  "Back to website": [
+    "Torna al sito",
+    "Retour au site"
+  ],
+  "Contact Adriforge — Start your project": [
+    "Contatta Adriforge — Avvia il tuo progetto",
+    "Contactez Adriforge — Lancez votre projet"
+  ],
+  "Contact Adriforge": [
+    "Contatta Adriforge",
+    "Contactez Adriforge"
+  ],
+  "Start your project": [
+    "Avvia il tuo progetto",
+    "Lancez votre projet"
+  ],
+  "Send a project brief and get a written reply from a senior engineer within one business day.": [
+    "Invia un brief del progetto e ricevi una risposta scritta da un ingegnere senior entro un giorno lavorativo.",
+    "Envoyez un brief de projet et recevez une réponse écrite d’un ingénieur senior sous un jour ouvré."
+  ],
+  "Contact": [
+    "Contatti",
+    "Contact"
+  ],
+  "Reply from a senior engineer within one business day.": [
+    "Risposta da un ingegnere senior entro un giorno lavorativo.",
+    "Réponse d’un ingénieur senior sous un jour ouvré."
+  ],
+  "Direct contact": [
+    "Contatto diretto",
+    "Contact direct"
+  ],
+  "Italy · European B2B engagements": [
+    "Italia · Incarichi B2B in Europa",
+    "Italie · Missions B2B en Europe"
+  ],
+  "European B2B engagements": [
+    "Incarichi B2B in Europa",
+    "Missions B2B en Europe"
+  ],
+  "An initial brief can be short. A business goal, current situation and target date are enough to start a useful conversation.": [
+    "Il brief iniziale può essere breve. Un obiettivo aziendale, la situazione attuale e una data di riferimento bastano per avviare un confronto utile.",
+    "Le brief initial peut être court. Un objectif métier, la situation actuelle et une date cible suffisent pour entamer une discussion utile."
+  ],
+  "What happens next": [
+    "Cosa succede dopo",
+    "La suite"
+  ],
+  "A conversation, not a sales funnel.": [
+    "Una conversazione, non un funnel di vendita.",
+    "Une conversation, pas un tunnel de vente."
+  ],
+  "We read your brief": [
+    "Leggiamo il tuo brief",
+    "Nous lisons votre brief"
+  ],
+  "A senior engineer reviews your goal and the initial constraints.": [
+    "Un ingegnere senior esamina il tuo obiettivo e i vincoli iniziali.",
+    "Un ingénieur senior examine votre objectif et les contraintes initiales."
+  ],
+  "We clarify the direction": [
+    "Chiariamo la direzione",
+    "Nous clarifions la direction"
+  ],
+  "We discuss priorities, technical context and whether the engagement is a good fit.": [
+    "Discutiamo priorità, contesto tecnico e adeguatezza della collaborazione.",
+    "Nous discutons des priorités, du contexte technique et de la pertinence de la collaboration."
+  ],
+  "We agree the starting point": [
+    "Concordiamo il punto di partenza",
+    "Nous convenons du point de départ"
+  ],
+  "The next step may be discovery, a consulting session or a defined delivery proposal.": [
+    "Il passo successivo può essere un’analisi iniziale, una sessione di consulenza o una proposta di realizzazione definita.",
+    "L’étape suivante peut être une phase de découverte, une session de conseil ou une proposition de réalisation définie."
+  ],
+  "Before sharing your brief": [
+    "Prima di condividere il tuo brief",
+    "Avant de partager votre brief"
+  ],
+  "A few useful details.": [
+    "Alcuni dettagli utili.",
+    "Quelques précisions utiles."
+  ],
+  "Should I include confidential documents?": [
+    "Devo includere documenti riservati?",
+    "Dois-je inclure des documents confidentiels ?"
+  ],
+  "Not in the first message. Describe the project at a high level; an NDA can be arranged before exchanging sensitive materials.": [
+    "Non nel primo messaggio. Descrivi il progetto a grandi linee; possiamo stipulare un NDA prima di scambiare materiali sensibili.",
+    "Pas dans le premier message. Décrivez le projet dans ses grandes lignes ; un NDA peut être conclu avant tout échange de documents sensibles."
+  ],
+  "Do I need a complete specification?": [
+    "Serve una specifica completa?",
+    "Ai-je besoin d’un cahier des charges complet ?"
+  ],
+  "No. Tell us the problem, your users and any existing system. Discovery can help define the scope.": [
+    "No. Raccontaci il problema, chi sono i tuoi utenti e gli eventuali sistemi esistenti. L’analisi iniziale può aiutare a definire il perimetro.",
+    "Non. Décrivez-nous le problème, vos utilisateurs et les éventuels systèmes existants. La phase de découverte peut aider à définir le périmètre."
+  ],
+  "Is there a minimum budget?": [
+    "C’è un budget minimo?",
+    "Y a-t-il un budget minimum ?"
+  ],
+  "There is no published fixed minimum. The scope and engagement model are discussed before a proposal is prepared.": [
+    "Non è previsto un minimo fisso pubblicato. Il perimetro e il modello di collaborazione vengono discussi prima di preparare una proposta.",
+    "Aucun minimum fixe n’est publié. Le périmètre et le modèle de collaboration sont discutés avant la préparation d’une proposition."
+  ],
+  "Cookie Policy": [
+    "Informativa sui cookie",
+    "Politique relative aux cookies"
+  ],
+  "Which cookies this site uses and how to change your choice.": [
+    "Quali cookie utilizza questo sito e come modificare la tua scelta.",
+    "Les cookies utilisés par ce site et la manière de modifier votre choix."
+  ],
+  "Essential storage remembers your language and cookie choice. Google advertising and analytics cookies load only after you accept. Clear your browser storage to change your choice.": [
+    "L’archiviazione essenziale memorizza la tua lingua e la scelta sui cookie. I cookie pubblicitari e di analisi di Google vengono caricati solo dopo la tua accettazione. Cancella i dati del sito nel browser per modificare la tua scelta.",
+    "Le stockage essentiel mémorise votre langue et votre choix concernant les cookies. Les cookies publicitaires et analytiques de Google ne sont chargés qu’après votre acceptation. Effacez les données du site dans votre navigateur pour modifier votre choix."
+  ],
+  "Adriforge — Senior software & AI engineering in Italy": [
+    "Adriforge — Ingegneria software e IA senior in Italia",
+    "Adriforge — Ingénierie logicielle et IA senior en Italie"
+  ],
+  "Senior software & AI engineering in Italy": [
+    "Ingegneria software e IA senior in Italia",
+    "Ingénierie logicielle et IA senior en Italie"
+  ],
+  "A team of four senior engineers building mobile apps, SaaS, AI and cloud platforms for European businesses. Start your B2B project with Adriforge.": [
+    "Un team di quattro ingegneri senior che sviluppa app mobili, SaaS, IA e piattaforme cloud per imprese europee. Avvia il tuo progetto B2B con Adriforge.",
+    "Une équipe de quatre ingénieurs seniors qui développe des applications mobiles, des SaaS, des solutions d’IA et des plateformes cloud pour les entreprises européennes. Lancez votre projet B2B avec Adriforge."
+  ],
+  "Independent engineering studio · Italy / Europe": [
+    "Studio indipendente di ingegneria · Italia / Europa",
+    "Studio d’ingénierie indépendant · Italie / Europe"
+  ],
+  "Europe": [
+    "Europa",
+    "Europe"
+  ],
+  "Good ideas. Great engineering.": [
+    "Buone idee. Grande ingegneria.",
+    "De bonnes idées. Une ingénierie de qualité."
+  ],
+  "A small team. A senior mindset.": [
+    "Un piccolo team. Una mentalità senior.",
+    "Une petite équipe. Une approche senior."
+  ],
+  "Four senior engineers. One accountable team. We work directly with you, from the first architecture decision to the next production release.": [
+    "Quattro ingegneri senior. Un unico team responsabile. Lavoriamo direttamente con te, dalla prima decisione architetturale al prossimo rilascio in produzione.",
+    "Quatre ingénieurs seniors. Une seule équipe responsable. Nous travaillons directement avec vous, de la première décision d’architecture à la prochaine mise en production."
+  ],
+  "From first idea to production.": [
+    "Dalla prima idea alla produzione.",
+    "De la première idée à la production."
+  ],
+  "A look at what we build.": [
+    "Uno sguardo a ciò che realizziamo.",
+    "Un aperçu de nos réalisations."
+  ],
+  "AI projects built by Sassi Hamdi — explore the challenges and solutions.": [
+    "Progetti IA realizzati da Sassi Hamdi — esplora le sfide e le soluzioni.",
+    "Projets IA réalisés par Sassi Hamdi — découvrez les défis et les solutions."
+  ],
+  "AI projects built by Sassi Hamdi": [
+    "Progetti IA realizzati da Sassi Hamdi",
+    "Projets IA réalisés par Sassi Hamdi"
+  ],
+  "explore the challenges and solutions.": [
+    "esplora le sfide e le soluzioni.",
+    "découvrez les défis et les solutions."
+  ],
+  "Meet the studio": [
+    "Scopri lo studio",
+    "Découvrez le studio"
+  ],
+  "Define the right problem": [
+    "Definiamo il problema giusto",
+    "Définir le bon problème"
+  ],
+  "Build with you": [
+    "Costruiamo insieme a te",
+    "Construire avec vous"
+  ],
+  "Launch. Improve. Repeat.": [
+    "Lancio. Miglioramento. Iterazione.",
+    "Lancer. Améliorer. Recommencer."
+  ],
+  "Illustrative engineering studio in Italy": [
+    "Studio di ingegneria illustrativo in Italia",
+    "Studio d’ingénierie illustratif en Italie"
+  ],
+  "EST. IN ANCONA": [
+    "FONDATO AD ANCONA",
+    "FONDÉ À ANCONA"
+  ],
+  "Mobile · Web · AI · Cloud": [
+    "Mobile · Web · IA · Cloud",
+    "Mobile · Web · IA · Cloud"
+  ],
+  "Mobile": [
+    "Mobile",
+    "Mobile"
+  ],
+  "Web": [
+    "Web",
+    "Web"
+  ],
+  "AI": [
+    "IA",
+    "IA"
+  ],
+  "Cloud": [
+    "Cloud",
+    "Cloud"
+  ],
+  "Let’s talk": [
+    "Parliamone",
+    "Parlons-en"
+  ],
+  "Legal notice — Adriforge / Sassi Hamdi": [
+    "Note legali — Adriforge / Sassi Hamdi",
+    "Mentions légales — Adriforge / Sassi Hamdi"
+  ],
+  "Legal notice": [
+    "Note legali",
+    "Mentions légales"
+  ],
+  "Business identification for Sassi Hamdi, Partita IVA 03056830429, operating as Adriforge in Italy.": [
+    "Dati identificativi dell’attività di Sassi Hamdi, Partita IVA 03056830429, che opera come Adriforge in Italia.",
+    "Informations d’identification de l’activité de Sassi Hamdi, Partita IVA 03056830429, exerçant sous le nom Adriforge en Italie."
+  ],
+  "Company details for Adriforge.": [
+    "Dati dell’attività di Adriforge.",
+    "Informations sur l’activité d’Adriforge."
+  ],
+  "Professional": [
+    "Professionista",
+    "Professionnel"
+  ],
+  "Website brand": [
+    "Marchio del sito web",
+    "Marque du site web"
+  ],
+  "Country": [
+    "Paese",
+    "Pays"
+  ],
+  "Business activity": [
+    "Attività professionale",
+    "Activité professionnelle"
+  ],
+  "B2B software engineering and technical consulting": [
+    "Ingegneria software B2B e consulenza tecnica",
+    "Ingénierie logicielle B2B et conseil technique"
+  ],
+  "Registered address and any additional required legal information are awaiting confirmation. This notice should be completed and reviewed before publication.": [
+    "L’indirizzo della sede e le eventuali ulteriori informazioni legali richieste sono in attesa di conferma. Queste note devono essere completate e verificate prima della pubblicazione.",
+    "L’adresse du siège et toute autre information légale requise sont en attente de confirmation. Ces mentions doivent être complétées et vérifiées avant publication."
+  ],
+  "Privacy Policy": [
+    "Informativa sulla privacy",
+    "Politique de confidentialité"
+  ],
+  "How Adriforge collects and protects personal data under GDPR (EU 2016/679).": [
+    "Come Adriforge raccoglie e protegge i dati personali ai sensi del GDPR (UE 2016/679).",
+    "Comment Adriforge collecte et protège les données personnelles conformément au RGPD (UE 2016/679)."
+  ],
+  "Data controller: Sassi Hamdi, Ancona, Italy. We collect only the details you send through the project form, to reply to you. Data is stored in the EU-hosted backend, never sold, and kept up to 24 months. You may request access, correction or deletion at any time by email. Full legal text to be reviewed before launch.": [
+    "Titolare del trattamento: Sassi Hamdi, Ancona, Italia. Raccogliamo solo i dati che invii tramite il modulo di progetto, per risponderti. I dati sono conservati nel backend ospitato nell’UE, non vengono mai venduti e sono conservati fino a 24 mesi. Puoi richiedere l’accesso, la rettifica o la cancellazione in qualsiasi momento via email. Il testo legale completo deve essere verificato prima del lancio.",
+    "Responsable du traitement : Sassi Hamdi, Ancona, Italie. Nous collectons uniquement les informations que vous envoyez via le formulaire de projet, afin de vous répondre. Les données sont stockées dans le backend hébergé dans l’UE, ne sont jamais vendues et sont conservées jusqu’à 24 mois. Vous pouvez demander leur accès, leur rectification ou leur suppression à tout moment par e-mail. Le texte juridique complet doit être vérifié avant le lancement."
+  ],
+  "Data controller": [
+    "Titolare del trattamento",
+    "Responsable du traitement"
+  ],
+  "Sassi Hamdi, Ancona, Italy. We collect only the details you send through the project form, to reply to you. Data is stored in the EU-hosted backend, never sold, and kept up to 24 months. You may request access, correction or deletion at any time by email. Full legal text to be reviewed before launch.": [
+    "Sassi Hamdi, Ancona, Italia. Raccogliamo solo i dati che invii tramite il modulo di progetto, per risponderti. I dati sono conservati nel backend ospitato nell’UE, non vengono mai venduti e sono conservati fino a 24 mesi. Puoi richiedere l’accesso, la rettifica o la cancellazione in qualsiasi momento via email. Il testo legale completo deve essere verificato prima del lancio.",
+    "Sassi Hamdi, Ancona, Italie. Nous collectons uniquement les informations que vous envoyez via le formulaire de projet, afin de vous répondre. Les données sont stockées dans le backend hébergé dans l’UE, ne sont jamais vendues et sont conservées jusqu’à 24 mois. Vous pouvez demander leur accès, leur rectification ou leur suppression à tout moment par e-mail. Le texte juridique complet doit être vérifié avant le lancement."
+  ],
+  "Sassi Hamdi — Founder & B2B engineering consultant": [
+    "Sassi Hamdi — Fondatore e consulente di ingegneria B2B",
+    "Sassi Hamdi — Fondateur et consultant en ingénierie B2B"
+  ],
+  "Founder & B2B engineering consultant": [
+    "Fondatore e consulente di ingegneria B2B",
+    "Fondateur et consultant en ingénierie B2B"
+  ],
+  "Work with Sassi Hamdi, founder of Adriforge in Italy, for software engineering, applied AI and platform consulting.": [
+    "Collabora con Sassi Hamdi, fondatore di Adriforge in Italia, per ingegneria software, IA applicata e consulenza sulle piattaforme.",
+    "Collaborez avec Sassi Hamdi, fondateur d’Adriforge en Italie, pour l’ingénierie logicielle, l’IA appliquée et le conseil en plateformes."
+  ],
+  "Senior Software Engineer, AI and Platform Engineer, founder of Adriforge.": [
+    "Ingegnere software senior, ingegnere IA e piattaforme, fondatore di Adriforge.",
+    "Ingénieur logiciel senior, ingénieur IA et plateformes, fondateur d’Adriforge."
+  ],
+  "AI-generated placeholder portrait, not a verified photo of Sassi Hamdi": [
+    "Ritratto segnaposto generato con l’IA, non una foto verificata di Sassi Hamdi",
+    "Portrait provisoire généré par IA, et non une photo vérifiée de Sassi Hamdi"
+  ],
+  "Illustrative portrait · real photo coming soon": [
+    "Ritratto illustrativo · foto reale in arrivo",
+    "Portrait illustratif · vraie photo à venir"
+  ],
+  "Illustrative portrait": [
+    "Ritratto illustrativo",
+    "Portrait illustratif"
+  ],
+  "real photo coming soon": [
+    "foto reale in arrivo",
+    "vraie photo à venir"
+  ],
+  "Your engineering partner in Italy.": [
+    "Il tuo partner di ingegneria in Italia.",
+    "Votre partenaire en ingénierie en Italie."
+  ],
+  "I’m Sassi Hamdi, founder of Adriforge. Together with three senior engineers, I help businesses turn ideas into reliable software, AI systems and cloud platforms.": [
+    "Sono Sassi Hamdi, fondatore di Adriforge. Insieme a tre ingegneri senior, aiuto le imprese a trasformare le idee in software affidabili, sistemi di IA e piattaforme cloud.",
+    "Je suis Sassi Hamdi, fondateur d’Adriforge. Avec trois ingénieurs seniors, j’aide les entreprises à transformer leurs idées en logiciels fiables, systèmes d’IA et plateformes cloud."
+  ],
+  "Based in Italy and working through B2B contracts and consulting engagements, I bring a direct, hands-on approach to your project.": [
+    "Con base in Italia, lavoro con contratti B2B e incarichi di consulenza, portando al tuo progetto un approccio diretto e operativo.",
+    "Basé en Italie et intervenant dans le cadre de contrats B2B et de missions de conseil, j’apporte à votre projet une approche directe et concrète."
+  ],
+  "Independent professional / Italy": [
+    "Professionista indipendente / Italia",
+    "Professionnel indépendant / Italie"
+  ],
+  "Independent professional": [
+    "Professionista indipendente",
+    "Professionnel indépendant"
+  ],
+  "Software engineering · Applied AI · Cloud & platforms · B2B consulting": [
+    "Ingegneria software · IA applicata · Cloud e piattaforme · Consulenza B2B",
+    "Ingénierie logicielle · IA appliquée · Cloud et plateformes · Conseil B2B"
+  ],
+  "Software engineering": [
+    "Ingegneria software",
+    "Ingénierie logicielle"
+  ],
+  "Applied AI": [
+    "IA applicata",
+    "IA appliquée"
+  ],
+  "Cloud & platforms": [
+    "Cloud e piattaforme",
+    "Cloud et plateformes"
+  ],
+  "B2B consulting": [
+    "Consulenza B2B",
+    "Conseil B2B"
+  ],
+  "Verified experience timeline and downloadable CV will be added once the CV is supplied.": [
+    "La cronologia verificata delle esperienze e il CV scaricabile saranno aggiunti una volta fornito il CV.",
+    "Un parcours professionnel vérifié et un CV téléchargeable seront ajoutés une fois le CV fourni."
+  ],
+  "Where I can help": [
+    "Dove posso aiutarti",
+    "Comment je peux vous aider"
+  ],
+  "Technical clarity. Practical direction.": [
+    "Chiarezza tecnica. Direzione concreta.",
+    "Clarté technique. Orientation concrète."
+  ],
+  "Product & software": [
+    "Prodotto e software",
+    "Produit et logiciel"
+  ],
+  "Discuss architecture, integrations and the route from an initial concept to a maintainable application.": [
+    "Confrontiamoci su architettura, integrazioni e percorso da un’idea iniziale a un’applicazione manutenibile.",
+    "Discutons de l’architecture, des intégrations et du parcours d’un concept initial à une application maintenable."
+  ],
+  "Identify useful automation opportunities and evaluate how data quality, model behaviour and human review affect a real product.": [
+    "Individua opportunità di automazione utili e valuta come la qualità dei dati, il comportamento del modello e la revisione umana influenzano un prodotto reale.",
+    "Identifiez des possibilités d’automatisation utiles et évaluez l’influence de la qualité des données, du comportement du modèle et de la validation humaine sur un produit réel."
+  ],
+  "Platform & delivery": [
+    "Piattaforma e realizzazione",
+    "Plateforme et réalisation"
+  ],
+  "Review deployment workflows, cloud architecture and the operating requirements of a production system.": [
+    "Esamina i flussi di distribuzione, l’architettura cloud e i requisiti operativi di un sistema in produzione.",
+    "Examinez les processus de déploiement, l’architecture cloud et les exigences d’exploitation d’un système en production."
+  ],
+  "Consulting engagements": [
+    "Incarichi di consulenza",
+    "Missions de conseil"
+  ],
+  "Start with a question worth answering.": [
+    "Parti da una domanda a cui vale la pena rispondere.",
+    "Partez d’une question qui mérite une réponse."
+  ],
+  "Architecture and technical decision review": [
+    "Revisione dell’architettura e delle decisioni tecniche",
+    "Revue de l’architecture et des décisions techniques"
+  ],
+  "Product feasibility and delivery planning": [
+    "Fattibilità del prodotto e pianificazione della realizzazione",
+    "Faisabilité produit et planification de la réalisation"
+  ],
+  "AI opportunity and integration assessment": [
+    "Valutazione delle opportunità e delle integrazioni IA",
+    "Évaluation des opportunités et des intégrations IA"
+  ],
+  "Cloud and engineering workflow review": [
+    "Revisione del cloud e dei flussi di ingegneria",
+    "Revue du cloud et des processus d’ingénierie"
+  ],
+  "Hands-on engineering alongside your team": [
+    "Sviluppo operativo al fianco del tuo team",
+    "Ingénierie concrète aux côtés de votre équipe"
+  ],
+  "A written scope before the engagement begins": [
+    "Un perimetro scritto prima dell’inizio dell’incarico",
+    "Un périmètre écrit avant le début de la mission"
+  ],
+  "Working together": [
+    "Lavorare insieme",
+    "Travailler ensemble"
+  ],
+  "Direct access, from the first conversation.": [
+    "Accesso diretto, fin dalla prima conversazione.",
+    "Un accès direct, dès le premier échange."
+  ],
+  "Can I work with you personally?": [
+    "Posso lavorare direttamente con te?",
+    "Puis-je travailler avec vous personnellement ?"
+  ],
+  "Yes. Consulting engagements can be led directly by Sassi Hamdi. When a broader delivery team is useful, the scope can include the Adriforge senior engineering team.": [
+    "Sì. Gli incarichi di consulenza possono essere guidati direttamente da Sassi Hamdi. Quando serve un team di realizzazione più ampio, il perimetro può includere il team di ingegneri senior di Adriforge.",
+    "Oui. Les missions de conseil peuvent être menées directement par Sassi Hamdi. Lorsqu’une équipe de réalisation plus large est utile, le périmètre peut inclure l’équipe d’ingénieurs seniors d’Adriforge."
+  ],
+  "Do you work under B2B contracts?": [
+    "Lavori con contratti B2B?",
+    "Travaillez-vous dans le cadre de contrats B2B ?"
+  ],
+  "Yes. Sassi Hamdi operates in Italy with Partita IVA": [
+    "Sì. Sassi Hamdi opera in Italia con Partita IVA",
+    "Oui. Sassi Hamdi exerce en Italie avec la Partita IVA"
+  ],
+  ". Scope, commercial terms and responsibilities are agreed before work begins.": [
+    ". Perimetro, condizioni commerciali e responsabilità vengono concordati prima dell’inizio dei lavori.",
+    ". Le périmètre, les conditions commerciales et les responsabilités sont convenus avant le début des travaux."
+  ],
+  "Can you share a full CV and project history?": [
+    "Puoi condividere un CV completo e la cronologia dei progetti?",
+    "Pouvez-vous partager un CV complet et un historique des projets ?"
+  ],
+  "A verified CV and approved project history will be made available here when supplied. The project concepts on this site are illustrations, not verified client references.": [
+    "Un CV verificato e una cronologia approvata dei progetti saranno disponibili qui una volta forniti. I concept di progetto su questo sito sono illustrazioni, non referenze clienti verificate.",
+    "Un CV vérifié et un historique de projets approuvé seront disponibles ici une fois fournis. Les concepts de projets présentés sur ce site sont des illustrations, et non des références clients vérifiées."
+  ],
+  "Let’s work together": [
+    "Lavoriamo insieme",
+    "Travaillons ensemble"
+  ],
+  "Engineering services — Adriforge Italy": [
+    "Servizi di ingegneria — Adriforge Italia",
+    "Services d’ingénierie — Adriforge Italie"
+  ],
+  "Engineering services": [
+    "Servizi di ingegneria",
+    "Services d’ingénierie"
+  ],
+  "Adriforge Italy": [
+    "Adriforge Italia",
+    "Adriforge Italie"
+  ],
+  "Explore mobile development, SaaS, AI automation and cloud consulting with a senior Italian B2B engineering team.": [
+    "Scopri sviluppo mobile, SaaS, automazione IA e consulenza cloud con un team italiano di ingegneri senior B2B.",
+    "Découvrez le développement mobile, le SaaS, l’automatisation IA et le conseil cloud avec une équipe italienne d’ingénieurs seniors B2B."
+  ],
+  "Adriforge / Engineering capabilities": [
+    "Adriforge / Competenze di ingegneria",
+    "Adriforge / Compétences en ingénierie"
+  ],
+  "Engineering capabilities": [
+    "Competenze di ingegneria",
+    "Compétences en ingénierie"
+  ],
+  "From the application your customers use to the infrastructure behind it. Senior engineering for ambitious businesses, with clear B2B agreements and direct collaboration.": [
+    "Dall’applicazione che usano i tuoi clienti all’infrastruttura che la sostiene. Ingegneria senior per imprese ambiziose, con accordi B2B chiari e collaborazione diretta.",
+    "De l’application utilisée par vos clients à l’infrastructure qui la soutient. Une ingénierie senior pour les entreprises ambitieuses, avec des accords B2B clairs et une collaboration directe."
+  ],
+  "Ways to work together": [
+    "Modi di collaborare",
+    "Modes de collaboration"
+  ],
+  "The right team. The right engagement.": [
+    "Il team giusto. La collaborazione giusta.",
+    "La bonne équipe. La bonne collaboration."
+  ],
+  "Delivery approach": [
+    "Approccio alla realizzazione",
+    "Approche de réalisation"
+  ],
+  "A process that makes progress visible.": [
+    "Un processo che rende visibili i progressi.",
+    "Un processus qui rend les progrès visibles."
+  ],
+  "Engineering standards": [
+    "Standard di ingegneria",
+    "Normes d’ingénierie"
+  ],
+  "More than a working prototype.": [
+    "Più di un prototipo funzionante.",
+    "Plus qu’un prototype fonctionnel."
+  ],
+  "Maintainability": [
+    "Manutenibilità",
+    "Maintenabilité"
+  ],
+  "Readable code, documented decisions and a handover your team can build on.": [
+    "Codice leggibile, decisioni documentate e un passaggio di consegne su cui il tuo team può costruire.",
+    "Un code lisible, des décisions documentées et un transfert sur lequel votre équipe peut s’appuyer."
+  ],
+  "Security & data": [
+    "Sicurezza e dati",
+    "Sécurité et données"
+  ],
+  "Access controls, data flows and third-party dependencies considered as part of the architecture.": [
+    "Controlli di accesso, flussi di dati e dipendenze di terze parti considerati come parte dell’architettura.",
+    "Contrôles d’accès, flux de données et dépendances tierces pris en compte dans l’architecture."
+  ],
+  "Production readiness": [
+    "Preparazione alla produzione",
+    "Préparation à la production"
+  ],
+  "Release workflows, monitoring and support expectations discussed before the launch date.": [
+    "Flussi di rilascio, monitoraggio e aspettative di assistenza discussi prima della data di lancio.",
+    "Processus de mise en production, supervision et attentes en matière d’assistance discutés avant la date de lancement."
+  ],
+  "Common questions": [
+    "Domande frequenti",
+    "Questions fréquentes"
+  ],
+  "Before we get started.": [
+    "Prima di iniziare.",
+    "Avant de commencer."
+  ],
+  "Tell us what you need": [
+    "Raccontaci di cosa hai bisogno",
+    "Dites-nous ce dont vous avez besoin"
+  ],
+  "— Adriforge": [
+    "— Adriforge",
+    "— Adriforge"
+  ],
+  "Service unavailable": [
+    "Servizio non disponibile",
+    "Service indisponible"
+  ],
+  "Senior engineering services for European businesses.": [
+    "Servizi di ingegneria senior per le imprese europee.",
+    "Services d’ingénierie senior pour les entreprises européennes."
+  ],
+  "Please contact us to discuss your project.": [
+    "Contattaci per parlare del tuo progetto.",
+    "Contactez-nous pour discuter de votre projet."
+  ],
+  "Adriforge / Services": [
+    "Adriforge / Servizi",
+    "Adriforge / Services"
+  ],
+  "Services": [
+    "Servizi",
+    "Services"
+  ],
+  "illustrative product concept": [
+    "concept illustrativo del prodotto",
+    "concept de produit illustratif"
+  ],
+  "Illustrative product concept": [
+    "Concept illustrativo del prodotto",
+    "Concept de produit illustratif"
+  ],
+  "Scope & deliverables": [
+    "Perimetro e risultati da consegnare",
+    "Périmètre et livrables"
+  ],
+  "Technical toolkit": [
+    "Strumenti tecnici",
+    "Outils techniques"
+  ],
+  "Technology follows the problem.": [
+    "La tecnologia segue il problema.",
+    "La technologie suit le problème."
+  ],
+  "The final stack is chosen for your requirements, constraints and team. These are technologies and practices we can discuss during discovery.": [
+    "Lo stack finale viene scelto in base ai tuoi requisiti, vincoli e team. Queste sono tecnologie e pratiche di cui possiamo discutere durante l’analisi iniziale.",
+    "Le choix final de la stack dépend de vos exigences, de vos contraintes et de votre équipe. Voici des technologies et des pratiques dont nous pouvons discuter lors de la phase de découverte."
+  ],
+  "Delivery": [
+    "Realizzazione",
+    "Réalisation"
+  ],
+  "From discovery to a working system.": [
+    "Dall’analisi iniziale a un sistema funzionante.",
+    "De la découverte à un système opérationnel."
+  ],
+  "Questions": [
+    "Domande",
+    "Questions"
+  ],
+  "The details matter.": [
+    "I dettagli contano.",
+    "Les détails comptent."
+  ],
+  "Project showcase — Adriforge": [
+    "Vetrina dei progetti — Adriforge",
+    "Présentation des projets — Adriforge"
+  ],
+  "Project showcase": [
+    "Vetrina dei progetti",
+    "Présentation des projets"
+  ],
+  "Explore Sassi Hamdi’s AI agents, personalised fitness app, immigration assistant, manufacturing platform, hotel voice agent and Founder OS.": [
+    "Esplora gli agenti IA, l’app di fitness personalizzata, l’assistente per l’immigrazione, la piattaforma manifatturiera, l’agente vocale per hotel e Founder OS di Sassi Hamdi.",
+    "Découvrez les agents IA, l’application de fitness personnalisée, l’assistant à l’immigration, la plateforme industrielle, l’agent vocal hôtelier et Founder OS de Sassi Hamdi."
+  ],
+  "All": [
+    "Tutti",
+    "Tous"
+  ],
+  "Adriforge / Product & engineering showcase": [
+    "Adriforge / Vetrina di prodotti e ingegneria",
+    "Adriforge / Présentation de produits et d’ingénierie"
+  ],
+  "Product & engineering showcase": [
+    "Vetrina di prodotti e ingegneria",
+    "Présentation de produits et d’ingénierie"
+  ],
+  "Local AI agents, personalised mobile experiences and connected business systems. Explore six projects built by Sassi Hamdi.": [
+    "Agenti IA locali, esperienze mobili personalizzate e sistemi aziendali connessi. Esplora sei progetti realizzati da Sassi Hamdi.",
+    "Agents IA locaux, expériences mobiles personnalisées et systèmes d’entreprise connectés. Découvrez six projets réalisés par Sassi Hamdi."
+  ],
+  "Project descriptions supplied by Sassi Hamdi. Client identities and performance figures are not published; visuals are illustrative until original screenshots are supplied.": [
+    "Descrizioni dei progetti fornite da Sassi Hamdi. Le identità dei clienti e i dati sulle prestazioni non sono pubblicati; le immagini sono illustrative fino alla fornitura delle schermate originali.",
+    "Descriptions des projets fournies par Sassi Hamdi. Les identités des clients et les chiffres de performance ne sont pas publiés ; les visuels sont illustratifs jusqu’à la fourniture des captures d’écran originales."
+  ],
+  "Project categories": [
+    "Categorie di progetto",
+    "Catégories de projets"
+  ],
+  "Case-study approach": [
+    "Approccio ai casi di studio",
+    "Approche des études de cas"
+  ],
+  "Evidence matters more than a headline.": [
+    "Le prove contano più di un titolo.",
+    "Les preuves comptent plus qu’un titre."
+  ],
+  "The starting point": [
+    "Il punto di partenza",
+    "Le point de départ"
+  ],
+  "The business problem, users and technical constraints that shape the brief.": [
+    "Il problema aziendale, gli utenti e i vincoli tecnici che definiscono il brief.",
+    "Le problème métier, les utilisateurs et les contraintes techniques qui façonnent le brief."
+  ],
+  "The decisions": [
+    "Le decisioni",
+    "Les décisions"
+  ],
+  "What was built, why that approach was chosen and which trade-offs mattered.": [
+    "Cosa è stato realizzato, perché è stato scelto quell’approccio e quali compromessi contavano.",
+    "Ce qui a été réalisé, pourquoi cette approche a été retenue et quels compromis comptaient."
+  ],
+  "The outcome": [
+    "Il risultato",
+    "Le résultat"
+  ],
+  "Approved evidence, product screenshots and measured results, with client permission.": [
+    "Prove approvate, schermate del prodotto e risultati misurati, con il consenso del cliente.",
+    "Preuves approuvées, captures d’écran du produit et résultats mesurés, avec l’autorisation du client."
+  ],
+  "What could we build for your business?": [
+    "Cosa potremmo realizzare per la tua impresa?",
+    "Que pourrions-nous réaliser pour votre entreprise ?"
+  ],
+  "Project unavailable": [
+    "Progetto non disponibile",
+    "Projet indisponible"
+  ],
+  "Challenge, solution, technologies and outcome evidence for": [
+    "Sfida, soluzione, tecnologie e prove dei risultati per",
+    "Défi, solution, technologies et preuves des résultats pour"
+  ],
+  ", described by Sassi Hamdi.": [
+    ", descritto da Sassi Hamdi.",
+    ", décrit par Sassi Hamdi."
+  ],
+  "Explore Adriforge's engineering project showcase.": [
+    "Esplora la vetrina dei progetti di ingegneria di Adriforge.",
+    "Découvrez la présentation des projets d’ingénierie d’Adriforge."
+  ],
+  "Adriforge / Work": [
+    "Adriforge / Progetti",
+    "Adriforge / Projets"
+  ],
+  "Work": [
+    "Progetti",
+    "Projets"
+  ],
+  "This project is no longer in the showcase.": [
+    "Questo progetto non è più nella vetrina.",
+    "Ce projet ne figure plus dans la présentation."
+  ],
+  "Back to work": [
+    "Torna ai progetti",
+    "Retour aux projets"
+  ],
+  "This project couldn’t load": [
+    "Impossibile caricare questo progetto",
+    "Ce projet n’a pas pu être chargé"
+  ],
+  "Please try again to load the project story.": [
+    "Riprova a caricare il racconto del progetto.",
+    "Veuillez réessayer de charger le récit du projet."
+  ],
+  "All projects": [
+    "Tutti i progetti",
+    "Tous les projets"
+  ],
+  "Case study": [
+    "Caso di studio",
+    "Étude de cas"
+  ],
+  "Concept study": [
+    "Studio concettuale",
+    "Étude conceptuelle"
+  ],
+  "Discipline": [
+    "Disciplina",
+    "Discipline"
+  ],
+  "Project status": [
+    "Stato del progetto",
+    "État du projet"
+  ],
+  "Built · founder-reported": [
+    "Realizzato · dichiarato dal fondatore",
+    "Réalisé · déclaré par le fondateur"
+  ],
+  "Built": [
+    "Realizzato",
+    "Réalisé"
+  ],
+  "Measured results": [
+    "Risultati misurati",
+    "Résultats mesurés"
+  ],
+  "Not yet verified": [
+    "Non ancora verificati",
+    "Pas encore vérifiés"
+  ],
+  "— illustrative product visual": [
+    "— immagine illustrativa del prodotto",
+    "— visuel de produit illustratif"
+  ],
+  "Project account supplied by Sassi Hamdi. Client identities and independent performance evidence are not published.": [
+    "Resoconto del progetto fornito da Sassi Hamdi. Le identità dei clienti e le prove indipendenti delle prestazioni non sono pubblicate.",
+    "Présentation du projet fournie par Sassi Hamdi. Les identités des clients et les preuves indépendantes de performance ne sont pas publiées."
+  ],
+  "Illustrative project concept; no delivered results are claimed.": [
+    "Concept illustrativo del progetto; non vengono rivendicati risultati conseguiti.",
+    "Concept de projet illustratif ; aucun résultat obtenu n’est revendiqué."
+  ],
+  "AI-generated project illustration, not a screenshot of this product. On-screen names, figures and interface details are illustrative.": [
+    "Illustrazione del progetto generata con l’IA, non una schermata di questo prodotto. I nomi, le cifre e i dettagli dell’interfaccia sullo schermo sono illustrativi.",
+    "Illustration du projet générée par IA, et non une capture d’écran de ce produit. Les noms, les chiffres et les détails de l’interface à l’écran sont illustratifs."
+  ],
+  "The challenge": [
+    "La sfida",
+    "Le défi"
+  ],
+  "The problem worth solving.": [
+    "Il problema che vale la pena risolvere.",
+    "Le problème qui mérite d’être résolu."
+  ],
+  "The solution": [
+    "La soluzione",
+    "La solution"
+  ],
+  "From complexity to a clear system.": [
+    "Dalla complessità a un sistema chiaro.",
+    "De la complexité à un système clair."
+  ],
+  "Technologies & integrations": [
+    "Tecnologie e integrazioni",
+    "Technologies et intégrations"
+  ],
+  "Proposed technologies": [
+    "Tecnologie proposte",
+    "Technologies proposées"
+  ],
+  "The tools behind the approach.": [
+    "Gli strumenti alla base dell’approccio.",
+    "Les outils derrière l’approche."
+  ],
+  "Implementation details have not been supplied.": [
+    "I dettagli di implementazione non sono stati forniti.",
+    "Les détails de mise en œuvre n’ont pas été fournis."
+  ],
+  "Delivered capabilities": [
+    "Funzionalità realizzate",
+    "Fonctionnalités réalisées"
+  ],
+  "What the system brings together.": [
+    "Ciò che il sistema riunisce.",
+    "Ce que le système rassemble."
+  ],
+  "Supported languages, as reported by Sassi Hamdi": [
+    "Lingue supportate, secondo quanto dichiarato da Sassi Hamdi",
+    "Langues prises en charge, selon les déclarations de Sassi Hamdi"
+  ],
+  "Measurable outcomes": [
+    "Risultati misurabili",
+    "Résultats mesurables"
+  ],
+  "Capabilities are clear. Impact needs evidence.": [
+    "Le funzionalità sono chiare. L’impatto richiede prove.",
+    "Les fonctionnalités sont claires. L’impact demande des preuves."
+  ],
+  "The capabilities above describe the work built. No measured before-and-after results have been supplied. The following indicators outline how impact could be evaluated; they are not achieved results.": [
+    "Le funzionalità sopra descritte illustrano il lavoro realizzato. Non sono stati forniti risultati misurati prima e dopo l’intervento. Gli indicatori seguenti delineano come si potrebbe valutare l’impatto; non sono risultati conseguiti.",
+    "Les fonctionnalités ci-dessus décrivent le travail réalisé. Aucun résultat mesuré avant et après intervention n’a été fourni. Les indicateurs suivants présentent comment l’impact pourrait être évalué ; il ne s’agit pas de résultats obtenus."
+  ],
+  "Suggested measurement": [
+    "Misurazione suggerita",
+    "Mesure suggérée"
+  ],
+  "Measured result: not supplied": [
+    "Risultato misurato: non fornito",
+    "Résultat mesuré : non fourni"
+  ],
+  "Measured result": [
+    "Risultato misurato",
+    "Résultat mesuré"
+  ],
+  "not supplied": [
+    "non fornito",
+    "non fourni"
+  ],
+  "Illustrative planning scenario · not actual results": [
+    "Scenario di pianificazione illustrativo · non sono risultati effettivi",
+    "Scénario de planification illustratif · pas des résultats réels"
+  ],
+  "Illustrative planning scenario": [
+    "Scenario di pianificazione illustrativo",
+    "Scénario de planification illustratif"
+  ],
+  "not actual results": [
+    "non sono risultati effettivi",
+    "pas des résultats réels"
+  ],
+  "What a future pilot could aim for.": [
+    "A cosa potrebbe puntare un futuro progetto pilota.",
+    "Ce qu’un futur projet pilote pourrait viser."
+  ],
+  "These example targets and time ranges are hypothetical planning figures, not measured results, past delivery times, validated estimates or guarantees. A new engagement requires discovery, baseline measurements and an agreed scope.": [
+    "Questi obiettivi e intervalli di tempo di esempio sono cifre ipotetiche di pianificazione, non risultati misurati, tempi di realizzazione passati, stime validate o garanzie. Un nuovo incarico richiede un’analisi iniziale, misurazioni di riferimento e un perimetro concordato.",
+    "Ces exemples d’objectifs et de délais sont des chiffres de planification hypothétiques, et non des résultats mesurés, des délais de réalisation passés, des estimations validées ou des garanties. Une nouvelle mission nécessite une phase de découverte, des mesures de référence et un périmètre convenu."
+  ],
+  "Illustrative target": [
+    "Obiettivo illustrativo",
+    "Objectif illustratif"
+  ],
+  "Illustrative pilot time range": [
+    "Intervallo di tempo illustrativo per un progetto pilota",
+    "Fourchette de délais illustrative pour un projet pilote"
+  ],
+  "This is not the time taken to build the original project. Integration access, data readiness and approval requirements can change the scope and schedule.": [
+    "Questo non è il tempo impiegato per realizzare il progetto originale. L’accesso alle integrazioni, la disponibilità dei dati e i requisiti di approvazione possono modificare il perimetro e il calendario.",
+    "Il ne s’agit pas du temps nécessaire à la réalisation du projet original. L’accès aux intégrations, la disponibilité des données et les exigences d’approbation peuvent modifier le périmètre et le calendrier."
+  ],
+  "Next project": [
+    "Progetto successivo",
+    "Projet suivant"
+  ],
+  "Have a similar challenge?": [
+    "Hai una sfida simile?",
+    "Vous avez un défi similaire ?"
+  ],
+  "No enquiries yet.": [
+    "Nessuna richiesta per ora.",
+    "Aucune demande pour le moment."
+  ],
+  "No records yet.": [
+    "Nessun record per ora.",
+    "Aucun enregistrement pour le moment."
+  ],
+  "Your next project": [
+    "Il tuo prossimo progetto",
+    "Votre prochain projet"
+  ],
+  "— illustrative visual": [
+    "— immagine illustrativa",
+    "— visuel illustratif"
+  ],
+  "AI-generated project illustration": [
+    "Illustrazione del progetto generata con l’IA",
+    "Illustration du projet générée par IA"
+  ],
+  "not a product screenshot": [
+    "non è una schermata del prodotto",
+    "il ne s’agit pas d’une capture d’écran du produit"
+  ],
+  "Explore case study:": [
+    "Esplora il caso di studio:",
+    "Découvrez l’étude de cas :"
+  ],
+  "We use essential cookies to run this site and, with your consent, advertising and analytics cookies (Google) to measure our campaigns.": [
+    "Utilizziamo cookie essenziali per il funzionamento di questo sito e, con il tuo consenso, cookie pubblicitari e di analisi (Google) per misurare le nostre campagne.",
+    "Nous utilisons des cookies essentiels au fonctionnement de ce site et, avec votre consentement, des cookies publicitaires et analytiques (Google) pour mesurer nos campagnes."
+  ],
+  "Reject": [
+    "Rifiuta",
+    "Refuser"
+  ],
+  "Accept": [
+    "Accetta",
+    "Accepter"
+  ],
+  "Senior software, AI and cloud engineering from Italy for companies across Europe.": [
+    "Ingegneria software, IA e cloud senior dall’Italia per aziende in tutta Europa.",
+    "Ingénierie logicielle, IA et cloud senior depuis l’Italie pour les entreprises de toute l’Europe."
+  ],
+  "Ancona (HQ) · Milano · Roma · Bologna": [
+    "Ancona (sede centrale) · Milano · Roma · Bologna",
+    "Ancona (siège) · Milano · Roma · Bologna"
+  ],
+  "Ancona (HQ)": [
+    "Ancona (sede centrale)",
+    "Ancona (siège)"
+  ],
+  "Mobile apps": [
+    "App mobili",
+    "Applications mobiles"
+  ],
+  "Web apps & SaaS": [
+    "App web e SaaS",
+    "Applications web et SaaS"
+  ],
+  "Cloud & DevOps": [
+    "Cloud e DevOps",
+    "Cloud et DevOps"
+  ],
+  "Company": [
+    "Azienda",
+    "Entreprise"
+  ],
+  "Studio": [
+    "Studio",
+    "Studio"
+  ],
+  "Founder": [
+    "Fondatore",
+    "Fondateur"
+  ],
+  "Owner area": [
+    "Area del titolare",
+    "Espace propriétaire"
+  ],
+  "Italian B2B engineering & consulting": [
+    "Ingegneria e consulenza B2B italiane",
+    "Ingénierie et conseil B2B italiens"
+  ],
+  "Adriforge / Explore": [
+    "Adriforge / Esplora",
+    "Adriforge / Explorer"
+  ],
+  "Explore": [
+    "Esplora",
+    "Explorer"
+  ],
+  "Please check the fields and try again.": [
+    "Controlla i campi e riprova.",
+    "Veuillez vérifier les champs et réessayer."
+  ],
+  "Dedicated senior team": [
+    "Team senior dedicato",
+    "Équipe senior dédiée"
+  ],
+  "ASAP": [
+    "Il prima possibile",
+    "Dès que possible"
+  ],
+  "1–3 months": [
+    "1–3 mesi",
+    "1–3 mois"
+  ],
+  "3–6 months": [
+    "3–6 mesi",
+    "3–6 mois"
+  ],
+  "Exploring": [
+    "In fase esplorativa",
+    "En phase exploratoire"
+  ],
+  "Main navigation": [
+    "Navigazione principale",
+    "Navigation principale"
+  ],
+  "Menu": [
+    "Menu",
+    "Menu"
+  ],
+  "Mobile navigation": [
+    "Navigazione mobile",
+    "Navigation mobile"
+  ],
+  "illustrative visual": [
+    "immagine illustrativa",
+    "visuel illustratif"
+  ],
+  "illustrative product visual": [
+    "immagine illustrativa del prodotto",
+    "visuel de produit illustratif"
   ]
 };

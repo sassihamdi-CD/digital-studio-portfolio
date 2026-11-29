@@ -1,5 +1,5 @@
 # Website completion
-- [ ] Complete professional English, Italian and French translations across all pages, shared controls and case-study content.
+- [x] Complete professional English, Italian and French translations across all pages, shared controls and case-study content.
 - [x] Generate six distinct project-specific visuals and verify them in previews and case studies.
 - [x] Add illustrative planning targets and time ranges without claiming achieved results or historical delivery dates.
 - [x] Replace illustrative catalogue with six founder-described AI projects and dedicated case studies.
