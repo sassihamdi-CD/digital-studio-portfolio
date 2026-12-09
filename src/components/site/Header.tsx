@@ -39,7 +39,7 @@ export function Header() {
               <Button variant="ghost" size="sm" key={l} onClick={() => setLang(l)} aria-pressed={lang === l} className={`px-1.5 uppercase ${lang === l ? "text-foreground" : "text-muted-foreground"}`}>{c(l)}</Button>
             ))}
           </div>
-          <Button asChild className="hidden h-auto whitespace-normal rounded-none py-2.5 md:inline-flex"><Link to="/contact">{c(t("cta_call"))}</Link></Button>
+          <Button asChild className="hidden h-auto whitespace-normal rounded-full py-2.5 md:inline-flex"><Link to="/contact">{c(t("cta_call"))}</Link></Button>
           <Button variant="ghost" size="icon" className="lg:hidden" aria-label={c("Menu")} aria-expanded={open} aria-controls="mobile-navigation" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</Button>
         </div>
       </div>
@@ -55,7 +55,7 @@ export function Header() {
                 <Button variant="ghost" size="sm" key={l} onClick={() => setLang(l)} aria-pressed={lang === l} className={`uppercase ${lang === l ? "text-foreground" : "text-muted-foreground"}`}>{c(l)}</Button>
               ))}
             </div>
-            <Button asChild className="mt-4 h-auto whitespace-normal rounded-none py-4"><Link to="/contact" onClick={() => setOpen(false)}>{c(t("cta_call"))}<ArrowUpRight /></Link></Button>
+            <Button asChild className="mt-4 h-auto whitespace-normal rounded-full py-4"><Link to="/contact" onClick={() => setOpen(false)}>{c(t("cta_call"))}<ArrowUpRight /></Link></Button>
           </div>
         </nav>
       )}

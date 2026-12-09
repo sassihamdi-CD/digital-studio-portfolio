@@ -61,7 +61,7 @@ export function LeadForm({ defaultService = "" }: { defaultService?: string }) {
         <input type="checkbox" name="consent" required className="mt-1 accent-foreground" />
         <span>{c(t("form_consent"))} <Link to="/privacy" className="underline">{c("Privacy Policy")}</Link></span>
       </label>
-      <Button type="submit" disabled={busy} className="h-auto rounded-none px-8 py-4 md:w-fit">
+      <Button type="submit" disabled={busy} className="h-auto rounded-full px-8 py-4 md:w-fit">
         {c(busy ? "…" : t("form_send"))} →
       </Button>
     </form>
