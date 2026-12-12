@@ -5,10 +5,10 @@ import { business } from "@/lib/business";
 export function Footer() {
   const c = useCopy();
   return (
-    <footer className="bg-ink text-ink-foreground">
+    <footer className="border-t border-border bg-ink text-ink-foreground">
       <div className="container-x grid gap-12 py-16 md:grid-cols-4">
         <div className="md:col-span-2">
-          <p className="font-serif text-4xl">{c("Adriforge")}<span className="text-accent">.</span></p>
+          <p className="text-4xl font-medium">{c("Adriforge")}<span className="text-accent">.</span></p>
           <p className="mt-4 max-w-sm text-sm opacity-70">{c("Senior software, AI and cloud engineering from Italy for companies across Europe.")}</p>
           <p className="mt-6 text-sm opacity-70">{c("Ancona (HQ) · Milano · Roma · Bologna")}</p>
         </div>
@@ -24,6 +24,8 @@ export function Footer() {
         <div className="text-sm">
           <p className="eyebrow mb-4 !text-ink-foreground/60">{c("Company")}</p>
           <ul className="space-y-2 opacity-80">
+            <li><Link to="/technologies">{c("Technologies")}</Link></li>
+            <li><Link to="/approach">{c("Approach")}</Link></li>
             <li><Link to="/about">{c("Studio")}</Link></li>
             <li><Link to="/sassi-hamdi">{c("Founder")}</Link></li>
             <li><Link to="/contact">{c("Contact")}</Link></li>

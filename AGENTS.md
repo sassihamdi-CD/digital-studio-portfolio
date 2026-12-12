@@ -39,3 +39,6 @@ use the editor.
 - Project detail pages use stable project IDs and an un-nested file route to avoid overview interception; validated case-study JSON stays on each editable project row, with founder-reported capabilities separated from unprovided performance evidence.
 - Generated project illustrations use CDN asset pointers mapped by stable project ID across lists and detail pages; uploaded project media takes precedence so authentic screenshots can replace illustrations.
 - Translate render-facing copy through the shared language context and editorial dictionary; keep source records, technical identifiers and submitted form values unchanged to preserve owner editing and consistent enquiries.
+
+- Keep the technology toolkit and delivery approach in dedicated file routes with shared presentation components, so navigation and detailed content stay consistent.
+- Technology logos use the simple-icons library and are labelled as toolkit references, not endorsements.

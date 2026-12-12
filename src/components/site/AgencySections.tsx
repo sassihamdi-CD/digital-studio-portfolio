@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 
 export function EditorialSection({ number, label, title, children }: { number: string; label: string; title: string; children: React.ReactNode }) {
   const c = useCopy();
-  return <section className="container-x border-t border-border py-16 md:py-24"><div className="mb-12 grid gap-6 md:grid-cols-[1fr_2fr]"><p className="eyebrow">{c(number)} / {c(label)}</p><h2 className="max-w-3xl text-4xl md:text-6xl">{c(title)}</h2></div>{c(children)}</section>;
+  return <section className="container-x border-t border-border py-20 md:py-24"><div className="reveal mb-12 grid gap-6 md:grid-cols-[1fr_2fr]"><p className="eyebrow">{c(number)} / {c(label)}</p><h2 className="max-w-3xl text-4xl md:text-5xl">{c(title)}</h2></div>{c(children)}</section>;
 }
 export function Engagements() {
   const c = useCopy();
@@ -14,11 +14,11 @@ export function Engagements() {
     ["Team extension", "Senior capacity in your team", "Work alongside your product and engineering leads. We align with your delivery rhythm, review process and existing technical standards."],
     ["Technical consulting", "Clarity before commitment", "Review an architecture, evaluate an AI use case or plan a cloud transition. Start with a focused question and leave with actionable recommendations."],
   ];
-  return <div className="grid gap-10 md:grid-cols-3">{items.map(([title, sub, text], i) => <article key={title} className="reveal glow-card p-7"><p className="text-sm text-accent">0{c(i + 1)}</p><h3 className="mt-5 text-3xl">{c(title)}</h3><p className="mt-5 text-sm font-medium">{c(sub)}</p><p className="mt-4 text-sm leading-7 text-muted-foreground">{c(text)}</p></article>)}</div>;
+  return <div className="grid gap-5 md:grid-cols-3">{items.map(([title, sub, text], i) => <article key={title} className="reveal glow-card p-7"><p className="text-sm text-accent">0{c(i + 1)}</p><h3 className="mt-5 text-3xl">{c(title)}</h3><p className="mt-5 text-sm font-medium">{c(sub)}</p><p className="mt-4 text-sm leading-7 text-muted-foreground">{c(text)}</p></article>)}</div>;
 }
 export function DeliveryProcess() {
   const c = useCopy();
-  return <div className="grid gap-8 md:grid-cols-4">{[
+  return <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-4">{[
     ["Discover", "Business goals, users, constraints and existing systems. We identify what matters before choosing the technology."],
     ["Design", "Prioritised scope, architecture and a practical delivery plan. Trade-offs are made visible, not hidden in estimates."],
     ["Engineer", "Iterative development, code review, automated checks and regular demonstrations of working software."],
@@ -38,7 +38,7 @@ export function AgencyFAQ({ items }: { items?: [string, string][] }) {
 }
 export function AgencyCTA({ title = "Let’s make your next move count." }: { title?: string }) {
   const c = useCopy();
-  return <section className="bg-ink py-16 text-ink-foreground md:py-24"><div className="container-x grid items-end gap-10 md:grid-cols-[2fr_1fr]"><div><p className="eyebrow text-ink-foreground/60">{c("Adriforge / Your next project")}</p><h2 className="mt-6 max-w-3xl text-4xl md:text-6xl">{c(title)}</h2><p className="mt-6 max-w-xl text-sm leading-7 text-ink-foreground/70">{c("Tell us where you are, what needs to change and what success looks like. We’ll discuss the right starting point.")}</p></div><Button asChild className="h-auto whitespace-normal rounded-full bg-ink-foreground py-4 text-ink hover:bg-ink-foreground/90"><Link to="/contact">{c("Discuss your project")}<ArrowUpRight /></Link></Button></div></section>;
+  return <section className="bg-ink py-16 text-ink-foreground md:py-24"><div className="container-x grid items-end gap-10 md:grid-cols-[2fr_1fr]"><div><p className="eyebrow text-ink-foreground/60">{c("Adriforge / Your next project")}</p><h2 className="mt-6 max-w-3xl text-4xl md:text-5xl">{c(title)}</h2><p className="mt-6 max-w-xl text-sm leading-7 text-ink-foreground/70">{c("Tell us where you are, what needs to change and what success looks like. We’ll discuss the right starting point.")}</p></div><Button asChild className="h-auto whitespace-normal rounded-full bg-ink-foreground py-4 text-ink hover:bg-ink-foreground/90"><Link to="/contact">{c("Discuss your project")}<ArrowUpRight /></Link></Button></div></section>;
 }
 export function Deliverables({ items }: { items: string[] }) {
   const c = useCopy();
