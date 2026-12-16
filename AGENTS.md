@@ -33,7 +33,7 @@ use the editor.
 - Uploaded website media stays in private storage; only references selected in public content can receive temporary signed URLs, preventing exposure of unrelated uploads.
 - Keep page rendering under TanStack file routes and the shared shell; use reusable content lists to keep management changes consistent across public pages.
 - Keep confirmed legal identifiers in a shared browser-safe business module to preserve formatting across legal pages and metadata.
-- Use progressive-enhancement intersection reveals and pathname-keyed transitions; content stays accessible without JavaScript or with reduced motion.
+- Use progressive-enhancement CSS view-timeline reveals and pathname-keyed transitions without mutating server-rendered classes; content stays visible without animation support or with reduced motion.
 - Service detail files use an un-nested trailing underscore so the overview cannot swallow the detail page while public URLs remain unchanged.
 
 - Project detail pages use stable project IDs and an un-nested file route to avoid overview interception; validated case-study JSON stays on each editable project row, with founder-reported capabilities separated from unprovided performance evidence.

@@ -1,6 +1,6 @@
 # Website completion
-- [ ] Redesign the agency with cinematic video, professional typography, technology logos and detailed approach/technology pages.
-- [ ] Verify redesign navigation, video playback and mobile layouts.
+- [x] Redesign the agency with cinematic video, professional typography, technology logos and detailed approach/technology pages.
+- [x] Verify redesign navigation, video playback, translations, reduced motion and mobile layouts.
 - [x] Complete professional English, Italian and French translations across all pages, shared controls and case-study content.
 - [x] Generate six distinct project-specific visuals and verify them in previews and case studies.
 - [x] Add illustrative planning targets and time ranges without claiming achieved results or historical delivery dates.

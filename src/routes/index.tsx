@@ -23,7 +23,7 @@ function Index() {
  useEffect(() => { if (paused) video.current?.pause(); else video.current?.play().catch(() => setPaused(true)); }, [paused]);
  return <>
  <section className="relative isolate overflow-hidden bg-ink text-ink-foreground">
-   <img src={heroPoster.url} alt="" className="absolute inset-0 -z-20 h-full w-full object-cover object-right" />
+   <img src={heroPoster.url} alt="" fetchPriority="high" width={1280} height={720} className="absolute inset-0 -z-20 h-full w-full object-cover object-right" />
    <video ref={video} src={data.settings['hero_video_url'] || heroVideo.url} poster={heroPoster.url} autoPlay muted loop playsInline aria-hidden="true" preload="metadata" className="absolute inset-0 -z-20 h-full w-full object-cover object-right motion-reduce:hidden" />
    <div className="absolute inset-0 -z-10 bg-ink/65" />
    <div className="container-x relative flex min-h-[580px] flex-col justify-between py-10 md:min-h-[680px] md:py-14">

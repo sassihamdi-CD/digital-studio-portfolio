@@ -2883,5 +2883,217 @@ export const translations: Record<string, readonly [string, string]> = {
   "illustrative product visual": [
     "immagine illustrativa del prodotto",
     "visuel de produit illustratif"
+  ],
+  "Technologies": [
+    "Tecnologie",
+    "Technologies"
+  ],
+  "Approach": [
+    "Metodo",
+    "Approche"
+  ],
+  "A connected technical foundation.": [
+    "Una base tecnologica connessa.",
+    "Une socle technique connecté."
+  ],
+  "A senior engineering team working directly with you, from the first technical conversation to release and handover.": [
+    "Un team di ingegneri senior lavora direttamente con te, dal primo confronto tecnico al rilascio e al passaggio di consegne.",
+    "Une équipe d’ingénieurs senior travaille directement avec vous, du premier échange technique jusqu’à la mise en production et au transfert de compétences."
+  ],
+  "Adriforge / Delivery approach": [
+    "Adriforge / Metodo di delivery",
+    "Adriforge / Approche de réalisation"
+  ],
+  "Adriforge / Technologies": [
+    "Adriforge / Tecnologie",
+    "Adriforge / Technologies"
+  ],
+  "Adriforge —": [
+    "Adriforge —",
+    "Adriforge —"
+  ],
+  "Agent workflows, retrieval and tool integrations. Human review, evaluation and data boundaries are part of the design.": [
+    "Flussi di lavoro degli agenti, retrieval e integrazioni di strumenti. Revisione umana, valutazione e confini dei dati sono parte integrante della progettazione.",
+    "Workflows d’agents, recherche augmentée et intégrations d’outils. La validation humaine, l’évaluation et les limites d’accès aux données font partie intégrante de la conception."
+  ],
+  "Agree priorities, integrations and acceptance criteria before committing to a delivery plan.": [
+    "Definiamo priorità, integrazioni e criteri di accettazione prima di impegnarci su un piano di delivery.",
+    "Nous définissons ensemble les priorités, les intégrations et les critères d’acceptation avant de nous engager sur un plan de réalisation."
+  ],
+  "Applied AI & integrations": [
+    "IA applicata e integrazioni",
+    "IA appliquée et intégrations"
+  ],
+  "Architecture decisions": [
+    "Decisioni di architettura",
+    "Décisions d’architecture"
+  ],
+  "Built for the next release, too.": [
+    "Progettato anche per la prossima release.",
+    "Conçu aussi pour la prochaine version."
+  ],
+  "Built to solve real problems.": [
+    "Creato per risolvere problemi concreti.",
+    "Conçu pour résoudre des problèmes concrets."
+  ],
+  "Clear B2B agreements": [
+    "Accordi B2B chiari",
+    "Des accords B2B clairs"
+  ],
+  "Clear boundaries": [
+    "Confini ben definiti",
+    "Des limites clairement définies"
+  ],
+  "Clear scope. Visible progress.": [
+    "Ambito chiaro. Progressi visibili.",
+    "Un périmètre clair. Des progrès visibles."
+  ],
+  "Cloud & operations": [
+    "Cloud e operations",
+    "Cloud et opérations"
+  ],
+  "Code review, automated checks and working demonstrations keep decisions grounded in the product.": [
+    "Code review, controlli automatici e demo di software funzionante mantengono ogni decisione ancorata al prodotto.",
+    "Les revues de code, les contrôles automatisés et les démonstrations de logiciels fonctionnels rattachent chaque décision au produit."
+  ],
+  "Confidence comes from the work.": [
+    "La fiducia nasce dal lavoro.",
+    "La confiance naît du travail."
+  ],
+  "Direct collaboration": [
+    "Collaborazione diretta",
+    "Collaboration directe"
+  ],
+  "Discover how Adriforge defines scope, engineers software and transfers knowledge through direct senior collaboration.": [
+    "Scopri come Adriforge definisce l’ambito, sviluppa il software e trasferisce conoscenze attraverso una collaborazione diretta con ingegneri senior.",
+    "Découvrez comment Adriforge définit le périmètre, conçoit les logiciels et transfère les connaissances grâce à une collaboration directe avec des ingénieurs senior."
+  ],
+  "Discovery before estimates": [
+    "Analisi prima dei preventivi",
+    "Cadrage avant estimation"
+  ],
+  "Documented trade-offs": [
+    "Compromessi documentati",
+    "Arbitrages documentés"
+  ],
+  "Engineering without lock-in.": [
+    "Ingegneria senza lock-in.",
+    "Une ingénierie sans dépendance imposée."
+  ],
+  "Explore our work": [
+    "Esplora i nostri progetti",
+    "Découvrez nos réalisations"
+  ],
+  "Explore service": [
+    "Scopri il servizio",
+    "Découvrir le service"
+  ],
+  "Explore the product, AI and cloud technologies behind Adriforge’s senior engineering approach.": [
+    "Esplora le tecnologie di prodotto, IA e cloud alla base dell’approccio ingegneristico senior di Adriforge.",
+    "Découvrez les technologies produit, IA et cloud qui soutiennent l’approche d’ingénierie senior d’Adriforge."
+  ],
+  "Four senior engineers": [
+    "Quattro ingegneri senior",
+    "Quatre ingénieurs senior"
+  ],
+  "From brief to release": [
+    "Dal brief al rilascio",
+    "Du brief à la mise en production"
+  ],
+  "Make hosting, performance, cost and maintenance decisions visible to your team.": [
+    "Rendiamo visibili al tuo team le decisioni su hosting, prestazioni, costi e manutenzione.",
+    "Nous rendons visibles à votre équipe les décisions concernant l’hébergement, les performances, les coûts et la maintenance."
+  ],
+  "Mobile applications, customer portals and SaaS platforms. Interfaces, APIs and data models designed as one coherent system.": [
+    "Applicazioni mobile, portali clienti e piattaforme SaaS. Interfacce, API e modelli di dati progettati come un unico sistema coerente.",
+    "Applications mobiles, portails clients et plateformes SaaS. Interfaces, API et modèles de données conçus comme un système cohérent."
+  ],
+  "One senior team for the applications, intelligence and infrastructure your business needs.": [
+    "Un unico team senior per le applicazioni, l’intelligenza e l’infrastruttura di cui la tua azienda ha bisogno.",
+    "Une seule équipe senior pour les applications, l’intelligence et l’infrastructure dont votre entreprise a besoin."
+  ],
+  "Our approach — Adriforge B2B delivery": [
+    "Il nostro metodo — Delivery B2B Adriforge",
+    "Notre approche — Réalisation B2B Adriforge"
+  ],
+  "Our delivery approach": [
+    "Il nostro metodo di delivery",
+    "Notre approche de réalisation"
+  ],
+  "Our engineering toolkit": [
+    "Il nostro toolkit tecnologico",
+    "Notre boîte à outils technologique"
+  ],
+  "Pause animation": [
+    "Metti in pausa l’animazione",
+    "Mettre l’animation en pause"
+  ],
+  "Pause background video": [
+    "Metti in pausa il video di sfondo",
+    "Mettre la vidéo d’arrière-plan en pause"
+  ],
+  "Play animation": [
+    "Riproduci l’animazione",
+    "Lire l’animation"
+  ],
+  "Play background video": [
+    "Riproduci il video di sfondo",
+    "Lire la vidéo d’arrière-plan"
+  ],
+  "Practical handover": [
+    "Passaggio di consegne operativo",
+    "Transfert de compétences concret"
+  ],
+  "Product engineering": [
+    "Ingegneria di prodotto",
+    "Ingénierie produit"
+  ],
+  "Quality & accountability": [
+    "Qualità e responsabilità",
+    "Qualité et responsabilité"
+  ],
+  "Real business impact.": [
+    "Impatto concreto sul business.",
+    "Un impact concret sur votre activité."
+  ],
+  "Repeatable environments, release pipelines and observability. Your team receives the documentation needed to operate the system.": [
+    "Ambienti riproducibili, pipeline di rilascio e osservabilità. Il tuo team riceve la documentazione necessaria per gestire il sistema.",
+    "Des environnements reproductibles, des pipelines de déploiement et de l’observabilité. Votre équipe reçoit la documentation nécessaire pour exploiter le système."
+  ],
+  "Review every iteration": [
+    "Revisione di ogni iterazione",
+    "Revue de chaque itération"
+  ],
+  "Scroll to explore": [
+    "Scorri per esplorare",
+    "Faites défiler pour découvrir"
+  ],
+  "Security by design": [
+    "Sicurezza fin dalla progettazione",
+    "Sécurité dès la conception"
+  ],
+  "Senior engineering.": [
+    "Ingegneria senior.",
+    "Ingénierie senior."
+  ],
+  "Separate application responsibilities, access roles and data ownership before implementation.": [
+    "Separiamo responsabilità applicative, ruoli di accesso e proprietà dei dati prima dello sviluppo.",
+    "Nous séparons les responsabilités applicatives, les rôles d’accès et la propriété des données avant le développement."
+  ],
+  "Source access, deployment documentation and operating responsibilities are defined in the agreement.": [
+    "Accesso al codice sorgente, documentazione di deployment e responsabilità operative sono definiti nell’accordo.",
+    "L’accès au code source, la documentation de déploiement et les responsabilités d’exploitation sont définis dans l’accord."
+  ],
+  "Technologies — Adriforge engineering toolkit": [
+    "Tecnologie — Il toolkit ingegneristico di Adriforge",
+    "Technologies — La boîte à outils d’ingénierie Adriforge"
+  ],
+  "The right tools for your product, your data and your team. Architecture decisions start with requirements—not trends.": [
+    "Gli strumenti giusti per il tuo prodotto, i tuoi dati e il tuo team. Le decisioni di architettura partono dai requisiti, non dalle tendenze.",
+    "Les outils adaptés à votre produit, à vos données et à votre équipe. Les décisions d’architecture partent des besoins, pas des tendances."
+  ],
+  "Tools shown are part of our engineering toolkit, not partner endorsements. The implementation stack is agreed for each engagement.": [
+    "Gli strumenti mostrati fanno parte del nostro toolkit ingegneristico e non costituiscono sponsorizzazioni. Lo stack di implementazione viene concordato per ogni incarico.",
+    "Les outils présentés font partie de notre boîte à outils d’ingénierie et ne constituent pas des recommandations de partenaires. La stack de mise en œuvre est définie pour chaque mission."
   ]
 };

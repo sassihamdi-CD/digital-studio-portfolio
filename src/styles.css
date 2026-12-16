@@ -182,16 +182,22 @@
 @utility animate-rise { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; animation-delay: var(--d, 0ms); }
 .page-enter { animation: page-enter 450ms ease-out both; }
 @keyframes page-enter { from { opacity: .4; } to { opacity: 1; } }
-.reveal-ready { opacity: 0; transform: translateY(24px); transition: opacity 650ms ease var(--d, 0ms), transform 650ms cubic-bezier(.2,.7,.2,1) var(--d, 0ms), border-color 350ms ease, background 350ms ease; }
-.reveal-ready.is-visible { opacity: 1; transform: none; }
-.reveal-ready.is-visible.glow-card:hover { transform: translateY(-4px); transition-delay: 0ms; }
+.reveal { opacity: 1; }
+@supports (animation-timeline: view()) {
+  .reveal {
+    animation: section-reveal 650ms cubic-bezier(.2,.7,.2,1) both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 35%;
+  }
+}
+@keyframes section-reveal { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 .mobile-navigation { animation: menu-enter 250ms ease-out both; max-height: calc(100svh - 64px); overflow-y: auto; }
 @keyframes menu-enter { from { transform: translateY(-8px); } to { transform: none; } }
 
 /* Hero backdrop */
 .hero-grid { background-image: linear-gradient(to right, color-mix(in oklab, var(--foreground) 5%, transparent) 1px, transparent 1px), linear-gradient(to bottom, color-mix(in oklab, var(--foreground) 5%, transparent) 1px, transparent 1px); background-size: 140px 140px; background-position: center top; mask-image: linear-gradient(to bottom, black 30%, transparent); }
 /* Technology logo marquee */
-.marquee { overflow: hidden; mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent); }
+.marquee { max-width: 100%; overflow: clip; mask-image: linear-gradient(to right, transparent, black 12%, black 88%, transparent); }
 .marquee-track { display: flex; width: max-content; gap: 0.75rem; animation: marquee 48s linear infinite; }
 .marquee-track.reverse { animation-direction: reverse; animation-duration: 60s; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
@@ -206,7 +212,7 @@
 .link-line:hover { background-size: 100% 1px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal-ready { opacity: 1; transform: none; }
+  .reveal { opacity: 1; transform: none; }
   .marquee { overflow-x: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
